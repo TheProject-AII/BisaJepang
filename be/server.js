@@ -8,6 +8,10 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+app.get('/health', (req, res) => {
+  res.json({ ok: true });
+});
+
 app.get('/api/health', (req, res) => {
   res.json({ ok: true, app: 'BisaJepang API' });
 });
@@ -20,6 +24,15 @@ app.get('/api/db-check', async (req, res) => {
     console.error(err.message);
     res.status(500).json({ ok: false, error: 'Koneksi database gagal' });
   }
+});
+
+app.get('/api/app-version/android', (req, res) => {
+  res.json({
+    version: process.env.ANDROID_VERSION || '1.0.0',
+    versionCode: Number(process.env.ANDROID_VERSION_CODE || 1),
+    forceUpdate: process.env.ANDROID_FORCE_UPDATE === 'true',
+    releaseNotes: process.env.ANDROID_RELEASE_NOTES || '',
+  });
 });
 
 app.use('/api/auth', authRouter);
