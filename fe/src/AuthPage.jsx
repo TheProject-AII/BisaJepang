@@ -88,6 +88,7 @@ export default function AuthPage() {
             justifyContent: "center",
             position: "relative",
             zIndex: 2,
+            flexShrink: 0,
           }}
         >
           {!isLogin && (
@@ -127,10 +128,20 @@ export default function AuthPage() {
           />
         </Box>
 
+        {/* Form: di tengah vertikal di antara bilah atas dan footer */}
         <Box
           component="form"
           onSubmit={submit}
-          sx={{ px: 5, pt: 2, pb: 7, flex: 1, position: "relative", zIndex: 1 }}
+          sx={{
+            px: 5,
+            py: 2,
+            flex: 1,
+            position: "relative",
+            zIndex: 1,
+            display: "flex",
+            flexDirection: "column",
+            justifyContent: "center",
+          }}
         >
           {/* Logo bulat */}
           <Box
@@ -143,6 +154,7 @@ export default function AuthPage() {
               overflow: "hidden",
               boxShadow: 1,
               bgcolor: "#fff",
+              flexShrink: 0,
             }}
           >
             <Box
@@ -264,9 +276,9 @@ export default function AuthPage() {
               <Box
                 sx={{ display: "flex", alignItems: "center", gap: 2, my: 1 }}
               >
-                <Box sx={{ flex: 1, height: 1, bgcolor: "#9e9e9e" }} />
+                <Box sx={{ flex: 1, height: "1px", bgcolor: "#bdbdbd" }} />
                 <Typography color="text.secondary">or</Typography>
-                <Box sx={{ flex: 1, height: 1, bgcolor: "#9e9e9e" }} />
+                <Box sx={{ flex: 1, height: "1px", bgcolor: "#bdbdbd" }} />
               </Box>
 
               <Button
@@ -294,30 +306,34 @@ export default function AuthPage() {
           )}
         </Box>
 
-        {isLogin && (
-          <Typography
-            variant="body2"
-            sx={{
-              textAlign: "center",
-              position: "absolute",
-              bottom: 16,
-              left: 0,
-              right: 0,
-              zIndex: 1,
-            }}
-          >
-            Don't have an account?{" "}
-            <Link
-              component="button"
-              type="button"
-              underline="none"
-              onClick={() => switchMode("register")}
-              sx={{ verticalAlign: "baseline", fontWeight: 750 }}
-            >
-              Create account
-            </Link>
+        {/* Footer: ikut alur halaman, tidak menempel absolut */}
+        <Box
+          sx={{
+            position: "relative",
+            zIndex: 1,
+            textAlign: "center",
+            pb: 1.5,
+            flexShrink: 0,
+          }}
+        >
+          {isLogin && (
+            <Typography variant="body2" sx={{ mb: 0.5 }}>
+              Don't have an account?{" "}
+              <Link
+                component="button"
+                type="button"
+                underline="none"
+                onClick={() => switchMode("register")}
+                sx={{ verticalAlign: "baseline", fontWeight: 750 }}
+              >
+                Create account
+              </Link>
+            </Typography>
+          )}
+          <Typography variant="caption" sx={{ color: "text.secondary" }}>
+            Versi {__APP_VERSION__} (build {__APP_BUILD__})
           </Typography>
-        )}
+        </Box>
       </Box>
     </Box>
   );
