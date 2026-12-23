@@ -58,37 +58,6 @@ rsync -a --delete "$SOURCE/fe/" "$PROD/fe/" \
 
 cp "$SOURCE/docker-compose.yml" "$PROD/docker-compose.yml"
 
-echo "===== SYNC ANDROID VERSION ====="
-ANDROID_VERSION_FILE="$SOURCE/fe/android/version.properties"
-BACKEND_ENV="$PROD/config/backend.env"
-
-set_env_value() {
-  local key="$1"
-  local value="$2"
-  if grep -q "^${key}=" "$BACKEND_ENV"; then
-    sed -i "s|^${key}=.*|${key}=${value}|" "$BACKEND_ENV"
-  else
-    printf '%s=%s\n' "$key" "$value" >> "$BACKEND_ENV"
-  fi
-}
-
-if [[ -f "$ANDROID_VERSION_FILE" ]]; then
-  ANDROID_VERSION=$(sed -n 's/^VERSION_NAME=//p' "$ANDROID_VERSION_FILE" | tr -d '\r' | tail -n 1)
-  ANDROID_VERSION_CODE=$(sed -n 's/^VERSION_CODE=//p' "$ANDROID_VERSION_FILE" | tr -d '\r' | tail -n 1)
-
-  if [[ -z "$ANDROID_VERSION" || ! "$ANDROID_VERSION_CODE" =~ ^[0-9]+$ ]]; then
-    echo "ERROR: Invalid Android version properties"
-    rollback
-    exit 1
-  fi
-
-  set_env_value "ANDROID_VERSION" "$ANDROID_VERSION"
-  set_env_value "ANDROID_VERSION_CODE" "$ANDROID_VERSION_CODE"
-  echo "Android Version: $ANDROID_VERSION ($ANDROID_VERSION_CODE)"
-else
-  echo "version.properties belum ada, versi Android di backend.env tidak diubah"
-fi
-
 echo "===== BUILD ====="
 APP_VERSION_PWA=$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' "$PROD/fe/package.json" | head -n 1)
 
