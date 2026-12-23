@@ -1,4 +1,5 @@
-﻿import { StrictMode } from 'react';
+﻿import VersiTeks from './VersiTeks.jsx'
+import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 import { CssBaseline, ThemeProvider, createTheme } from '@mui/material';
@@ -15,9 +16,10 @@ createRoot(document.getElementById('root')).render(
     <ThemeProvider theme={theme}>
       <CssBaseline />
       <BrowserRouter>
-        <App />
+        <App /><VersiTeks />
       </BrowserRouter>
     </ThemeProvider>
   </StrictMode>
 );
+
 

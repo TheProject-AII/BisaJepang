@@ -1,4 +1,4 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
   Alert,
@@ -18,6 +18,7 @@ import ArrowBackIosNew from "@mui/icons-material/ArrowBackIosNew";
 import GoogleIcon from "@mui/icons-material/Google";
 import { api, setSession } from "./api.js";
 import logo from "./assets/logo.png";
+import logoTulisan from "./assets/logo-login.png";
 
 export default function AuthPage() {
   const navigate = useNavigate();
@@ -77,31 +78,46 @@ export default function AuthPage() {
           flexDirection: "column",
         }}
       >
-        {/* Bilah atas */}
+        {/* Hiasan merah di atas */}
         <Box
+          component="svg"
+          viewBox="0 0 400 120"
+          preserveAspectRatio="none"
           sx={{
-            bgcolor: "primary.main",
-            color: "#fff",
-            height: 56,
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            position: "relative",
-            zIndex: 2,
+            position: "absolute",
+            left: 0,
+            top: 0,
+            width: "100%",
+            height: 90,
+            zIndex: 0,
           }}
         >
-          {!isLogin && (
+          <path
+            d="M0 0 L400 0 L400 55 C330 95 260 40 190 65 C120 90 60 50 0 75 Z"
+            fill="#f7c9c9"
+          />
+          <path
+            d="M0 0 L400 0 L400 35 C330 70 260 20 190 45 C120 70 60 30 0 55 Z"
+            fill="#D32F2F"
+          />
+        </Box>
+        {!isLogin && (
+          <>
             <IconButton
               onClick={() => switchMode("login")}
-              sx={{ color: "#fff", position: "absolute", left: 8 }}
+              sx={{ color: "#fff", position: "absolute", left: 8, top: 4, zIndex: 2 }}
             >
               <ArrowBackIosNew fontSize="small" />
             </IconButton>
-          )}
-          <Typography fontWeight={600}>
-            {isLogin ? "Masuk" : "Daftar"}
-          </Typography>
-        </Box>
+            <Typography
+              fontWeight={600}
+              sx={{ color: "#fff", position: "absolute", top: 12, left: 0, right: 0, textAlign: "center", zIndex: 2 }}
+            >
+              Daftar
+            </Typography>
+          </>
+        )}
+        <Box sx={{ height: 56, flexShrink: 0 }} />
 
         {/* Latar gelombang */}
         <Box
@@ -127,10 +143,20 @@ export default function AuthPage() {
           />
         </Box>
 
+        {/* Form: di tengah vertikal di antara bilah atas dan footer */}
         <Box
           component="form"
           onSubmit={submit}
-          sx={{ px: 5, pt: 2, pb: 7, flex: 1, position: "relative", zIndex: 1 }}
+          sx={{
+            px: 5,
+            py: 2,
+            flex: 1,
+            position: "relative",
+            zIndex: 1,
+            display: "flex",
+            flexDirection: "column",
+            justifyContent: "center",
+          }}
         >
           {/* Logo bulat */}
           <Box
@@ -143,6 +169,7 @@ export default function AuthPage() {
               overflow: "hidden",
               boxShadow: 1,
               bgcolor: "#fff",
+              flexShrink: 0,
             }}
           >
             <Box
@@ -165,9 +192,7 @@ export default function AuthPage() {
               mb: 2,
             }}
           >
-            <Typography fontWeight={800} fontSize={22} color="primary.main">
-              BisaJepang
-            </Typography>
+            <Box component="img" src={logoTulisan} alt="BisaJepang" sx={{ width: 170, height: "auto", display: "block" }} />
           </Box>
 
           {error && (
@@ -264,9 +289,9 @@ export default function AuthPage() {
               <Box
                 sx={{ display: "flex", alignItems: "center", gap: 2, my: 1 }}
               >
-                <Box sx={{ flex: 1, height: 1, bgcolor: "#9e9e9e" }} />
+                <Box sx={{ flex: 1, height: "1px", bgcolor: "#bdbdbd" }} />
                 <Typography color="text.secondary">or</Typography>
-                <Box sx={{ flex: 1, height: 1, bgcolor: "#9e9e9e" }} />
+                <Box sx={{ flex: 1, height: "1px", bgcolor: "#bdbdbd" }} />
               </Box>
 
               <Button
@@ -294,30 +319,34 @@ export default function AuthPage() {
           )}
         </Box>
 
-        {isLogin && (
-          <Typography
-            variant="body2"
-            sx={{
-              textAlign: "center",
-              position: "absolute",
-              bottom: 16,
-              left: 0,
-              right: 0,
-              zIndex: 1,
-            }}
-          >
-            Don't have an account?{" "}
-            <Link
-              component="button"
-              type="button"
-              underline="none"
-              onClick={() => switchMode("register")}
-              sx={{ verticalAlign: "baseline", fontWeight: 750 }}
-            >
-              Create account
-            </Link>
+        {/* Footer: ikut alur halaman, tidak menempel absolut */}
+        <Box
+          sx={{
+            position: "relative",
+            zIndex: 1,
+            textAlign: "center",
+            pb: 1.5,
+            flexShrink: 0,
+          }}
+        >
+          {isLogin && (
+            <Typography variant="body2" sx={{ mb: 0.5 }}>
+              Don't have an account?{" "}
+              <Link
+                component="button"
+                type="button"
+                underline="none"
+                onClick={() => switchMode("register")}
+                sx={{ verticalAlign: "baseline", fontWeight: 750 }}
+              >
+                Create account
+              </Link>
+            </Typography>
+          )}
+          <Typography variant="caption" sx={{ color: "text.secondary" }}>
+            Versi {__APP_VERSION__} (build {__APP_BUILD__})
           </Typography>
-        )}
+        </Box>
       </Box>
     </Box>
   );
