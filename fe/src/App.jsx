@@ -1,10 +1,11 @@
-﻿import { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Navigate, Outlet, Route, Routes } from 'react-router-dom';
 import AuthPage from './AuthPage.jsx';
 import MainLayout from './MainLayout.jsx';
 import Belajar from './Belajar.jsx';
 import Latihan from './Latihan.jsx';
 import LatihanUjian from './LatihanUjian.jsx';
+import Kosakata from './Kosakata.jsx';
 import Profil from './Profil.jsx';
 import Splash, { SPLASH_MS } from './Splash.jsx';
 import { getToken } from './api.js';
@@ -37,6 +38,7 @@ export default function App() {
           <Route path="/profil" element={<Profil />} />
         </Route>
         <Route path="/latihan/:level" element={<LatihanUjian />} />
+        <Route path="/kosakata" element={<Kosakata />} />
       </Route>
       <Route path="*" element={<Navigate to="/belajar" replace />} />
     </Routes>

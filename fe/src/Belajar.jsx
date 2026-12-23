@@ -1,4 +1,4 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
   Box,
@@ -33,6 +33,15 @@ export default function Belajar() {
   const navigate = useNavigate();
   const [msg, setMsg] = useState("");
   const soon = () => setMsg("Segera hadir");
+  const buka = (s, teori) => {
+    if (s.title === "Kosakata") {
+      navigate(teori ? "/kosakata?tab=teori&jenis=kosakata" : "/kosakata?tab=latihan");
+    } else if (s.title === "Kanji" && teori) {
+      navigate("/kosakata?tab=teori&jenis=kanji");
+    } else {
+      soon();
+    }
+  };
 
   return (
     <Box sx={{ p: 2 }}>
@@ -100,7 +109,7 @@ export default function Belajar() {
             sx={{ borderRadius: 1.5, borderColor: s.color, borderWidth: 2 }}
           >
             <CardActionArea
-              onClick={soon}
+              onClick={() => buka(s, false)}
               sx={{
                 p: 1.5,
                 display: "flex",
@@ -129,7 +138,7 @@ export default function Belajar() {
           {skills.map((s) => (
             <CardActionArea
               key={s.title}
-              onClick={soon}
+              onClick={() => buka(s, true)}
               sx={{
                 py: 2,
                 display: "flex",
