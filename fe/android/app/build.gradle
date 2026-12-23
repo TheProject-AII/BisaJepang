@@ -1,4 +1,4 @@
-﻿apply plugin: 'com.android.application'
+apply plugin: 'com.android.application'
 
 // ===== Versi aplikasi dari android/version.properties =====
 def versionPropsFile = file('../version.properties')

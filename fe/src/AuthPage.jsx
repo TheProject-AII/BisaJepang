@@ -1,4 +1,4 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
   Alert,
@@ -18,6 +18,7 @@ import ArrowBackIosNew from "@mui/icons-material/ArrowBackIosNew";
 import GoogleIcon from "@mui/icons-material/Google";
 import { api, setSession } from "./api.js";
 import logo from "./assets/logo.png";
+import logoTulisan from "./assets/logo-login.png";
 
 export default function AuthPage() {
   const navigate = useNavigate();
@@ -77,32 +78,46 @@ export default function AuthPage() {
           flexDirection: "column",
         }}
       >
-        {/* Bilah atas */}
+        {/* Hiasan merah di atas */}
         <Box
+          component="svg"
+          viewBox="0 0 400 120"
+          preserveAspectRatio="none"
           sx={{
-            bgcolor: "primary.main",
-            color: "#fff",
-            height: 56,
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            position: "relative",
-            zIndex: 2,
-            flexShrink: 0,
+            position: "absolute",
+            left: 0,
+            top: 0,
+            width: "100%",
+            height: 90,
+            zIndex: 0,
           }}
         >
-          {!isLogin && (
+          <path
+            d="M0 0 L400 0 L400 55 C330 95 260 40 190 65 C120 90 60 50 0 75 Z"
+            fill="#f7c9c9"
+          />
+          <path
+            d="M0 0 L400 0 L400 35 C330 70 260 20 190 45 C120 70 60 30 0 55 Z"
+            fill="#D32F2F"
+          />
+        </Box>
+        {!isLogin && (
+          <>
             <IconButton
               onClick={() => switchMode("login")}
-              sx={{ color: "#fff", position: "absolute", left: 8 }}
+              sx={{ color: "#fff", position: "absolute", left: 8, top: 4, zIndex: 2 }}
             >
               <ArrowBackIosNew fontSize="small" />
             </IconButton>
-          )}
-          <Typography fontWeight={600}>
-            {isLogin ? "Masuk" : "Daftar"}
-          </Typography>
-        </Box>
+            <Typography
+              fontWeight={600}
+              sx={{ color: "#fff", position: "absolute", top: 12, left: 0, right: 0, textAlign: "center", zIndex: 2 }}
+            >
+              Daftar
+            </Typography>
+          </>
+        )}
+        <Box sx={{ height: 56, flexShrink: 0 }} />
 
         {/* Latar gelombang */}
         <Box
@@ -177,9 +192,7 @@ export default function AuthPage() {
               mb: 2,
             }}
           >
-            <Typography fontWeight={800} fontSize={22} color="primary.main">
-              BisaJepang
-            </Typography>
+            <Box component="img" src={logoTulisan} alt="BisaJepang" sx={{ width: 170, height: "auto", display: "block" }} />
           </Box>
 
           {error && (
