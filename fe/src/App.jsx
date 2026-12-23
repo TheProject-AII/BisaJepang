@@ -1,9 +1,17 @@
 ﻿import { useEffect, useState } from 'react';
-import { Navigate, Route, Routes } from 'react-router-dom';
+import { Navigate, Outlet, Route, Routes } from 'react-router-dom';
 import AuthPage from './AuthPage.jsx';
-import Home from './Home.jsx';
+import MainLayout from './MainLayout.jsx';
+import Belajar from './Belajar.jsx';
+import Latihan from './Latihan.jsx';
+import LatihanUjian from './LatihanUjian.jsx';
+import Profil from './Profil.jsx';
 import Splash, { SPLASH_MS } from './Splash.jsx';
 import { getToken } from './api.js';
+
+function AuthOnly() {
+  return getToken() ? <Outlet /> : <Navigate to="/masuk" replace />;
+}
 
 export default function App() {
   const [splash, setSplash] = useState(() => !sessionStorage.getItem('splash'));
@@ -22,8 +30,15 @@ export default function App() {
   return (
     <Routes>
       <Route path="/masuk" element={<AuthPage />} />
-      <Route path="/" element={getToken() ? <Home /> : <Navigate to="/masuk" replace />} />
-      <Route path="*" element={<Navigate to="/" replace />} />
+      <Route element={<AuthOnly />}>
+        <Route element={<MainLayout />}>
+          <Route path="/belajar" element={<Belajar />} />
+          <Route path="/latihan" element={<Latihan />} />
+          <Route path="/profil" element={<Profil />} />
+        </Route>
+        <Route path="/latihan/:level" element={<LatihanUjian />} />
+      </Route>
+      <Route path="*" element={<Navigate to="/belajar" replace />} />
     </Routes>
   );
 }
