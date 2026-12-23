@@ -1,4 +1,11 @@
-apply plugin: 'com.android.application'
+﻿apply plugin: 'com.android.application'
+
+// ===== Versi aplikasi dari android/version.properties =====
+def versionPropsFile = file('../version.properties')
+def versionProps = new Properties()
+versionPropsFile.withInputStream { versionProps.load(it) }
+def appVersionName = versionProps['VERSION_NAME'].trim()
+def appVersionCode = versionProps['VERSION_CODE'].trim().toInteger()
 
 android {
     namespace = "id.somak.bisajepang"
@@ -7,8 +14,8 @@ android {
         applicationId "id.somak.bisajepang"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "1.0"
+        versionCode appVersionCode
+        versionName appVersionName
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -51,4 +58,16 @@ try {
     }
 } catch(Exception e) {
     logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
+}
+
+// Naikkan VERSION_CODE (nomor build berikutnya) setelah APK selesai dibuat
+tasks.whenTaskAdded { t ->
+    if (t.name == 'assembleDebug' || t.name == 'assembleRelease') {
+        t.doLast {
+            def props = new Properties()
+            versionPropsFile.withInputStream { props.load(it) }
+            def next = props['VERSION_CODE'].trim().toInteger() + 1
+            versionPropsFile.text = "VERSION_NAME=${props['VERSION_NAME'].trim()}\nVERSION_CODE=${next}\n"
+        }
+    }
 }
