@@ -1,0 +1,1295 @@
+﻿Level;Unit;Kata;Bacaan;Romaji;Arti Inggris (acuan);Arti (Indonesia);Contoh kalimat;Sumber data
+N5;;あさって;;asatte;day after tomorrow;lusa;;OpenJLPT
+N5;;あそこ;;asoko;over there;di sana (jauh);;OpenJLPT
+N5;;あちら;;achira;there;"sana; arah sana (sopan)";;OpenJLPT
+N5;;あっち;;atchi;over there;"sana; arah sana";;OpenJLPT
+N5;;あなた;;anata;you;"Anda; kamu";;OpenJLPT
+N5;;あの;;ano;that over there;itu (yang jauh);;OpenJLPT
+N5;;アパート;;apaato;apartment;apartemen;;OpenJLPT
+N5;;あびる;;abiru;"to bathe; to shower";"mandi; mandi pancuran";;OpenJLPT
+N5;;あまり;;amari;not very;"tidak begitu; kurang";;OpenJLPT
+N5;;ある;;aru;"to be; to have (used for inanimate objects)";"ada (benda mati); memiliki";;OpenJLPT
+N5;;あれ;;are;that;itu (yang jauh);;OpenJLPT
+N5;;いい/よい;;ii/yoi;good;"baik; bagus";;OpenJLPT
+N5;;いいえ;;iie;no;tidak;;OpenJLPT
+N5;;いかが;;ikaga;how;bagaimana (sopan);;OpenJLPT
+N5;;いくつ;;ikutsu;"how many?; how old?";"berapa banyak; berapa umur";;OpenJLPT
+N5;;いくら;;ikura;how much?;berapa harganya;;OpenJLPT
+N5;;いす;;isu;chair;kursi;;OpenJLPT
+N5;;いちばん;;ichiban;"best; first";"paling; nomor satu";;OpenJLPT
+N5;;いつ;;itsu;when;kapan;;OpenJLPT
+N5;;いつも;;itsumo;always;selalu;;OpenJLPT
+N5;;いろいろ;;iroiro;various;bermacam-macam;;OpenJLPT
+N5;;ええ;;ee;yes;ya;;OpenJLPT
+N5;;エレベーター;;erebeetaa;elevator;lift;;OpenJLPT
+N5;;おいしい;;oishii;delicious;enak;;OpenJLPT
+N5;;おなか;;onaka;stomach;perut;;OpenJLPT
+N5;;おばあさん;;obaasan;"grandmother; female senior-citizen";"nenek; wanita lanjut usia";;OpenJLPT
+N5;;おまわりさん;;omawarisan;friendly term for policeman;polisi (sebutan akrab);;OpenJLPT
+N5;;おもしろい;;omoshiroi;interesting;"menarik; lucu";;OpenJLPT
+N5;;お菓子;おかし;okashi;"sweets; candy";"kue; permen";;OpenJLPT
+N5;;お金;おかね;okane;money;uang;;OpenJLPT
+N5;;お兄さん;おにいさん;oniisan;(honorable) older brother;kakak laki-laki (hormat);;OpenJLPT
+N5;;お皿;おさら;osara;"plate; dish";piring;;OpenJLPT
+N5;;お姉さん;おねえさん;oneesan;(honorable) older sister;kakak perempuan (hormat);;OpenJLPT
+N5;;お手洗い;おてあらい;otearai;bathroom;"toilet; kamar kecil";;OpenJLPT
+N5;;お酒;おさけ;osake;"alcohol; rice wine";"minuman keras; sake";;OpenJLPT
+N5;;お茶;おちゃ;ocha;green tea;teh hijau;;OpenJLPT
+N5;;お父さん;おとうさん;otousan;(honorable) father;ayah (hormat);;OpenJLPT
+N5;;お風呂;おふろ;ofuro;bath;"bak mandi; mandi air hangat";;OpenJLPT
+N5;;お弁当;おべんとう;obentou;boxed lunch;bekal makan;;OpenJLPT
+N5;;お母さん;おかあさん;okaasan;(honorable) mother;ibu (hormat);;OpenJLPT
+N5;;かかる;;kakaru;to take time or money;memakan (waktu atau biaya);;OpenJLPT
+N5;;かぎ;;kagi;key;kunci;;OpenJLPT
+N5;;かける;;kakeru;to call by phone;"menelepon; menggantungkan";;OpenJLPT
+N5;;カップ;;kappu;cup;cangkir;;OpenJLPT
+N5;;かばん;;kaban;"bag; basket";tas;;OpenJLPT
+N5;;カメラ;;kamera;camera;kamera;;OpenJLPT
+N5;;カレー;;karee;curry;kari;;OpenJLPT
+N5;;カレンダー;;karendaa;calendar;kalender;;OpenJLPT
+N5;;かわいい;;kawaii;cute;"lucu; imut";;OpenJLPT
+N5;;ギター;;gitaa;guitar;gitar;;OpenJLPT
+N5;;きれい;;kirei;"pretty; clean";"cantik; bersih";;OpenJLPT
+N5;;キロ/キログラム;;kiro/kiroguramu;kilogram;kilogram;;OpenJLPT
+N5;;キロ/キロメートル;;kiro/kiromeetoru;kilometre;kilometer;;OpenJLPT
+N5;;ください;;kudasai;please;tolong (berikan);;OpenJLPT
+N5;;クラス;;kurasu;class;kelas;;OpenJLPT
+N5;;グラム;;guramu;gram;gram;;OpenJLPT
+N5;;コート;;kooto;"coat; tennis court";"mantel; lapangan tenis";;OpenJLPT
+N5;;コーヒー;;koohii;coffee;kopi;;OpenJLPT
+N5;;ここ;;koko;here;di sini;;OpenJLPT
+N5;;こちら;;kochira;this person or way;"ini; sebelah sini (sopan)";;OpenJLPT
+N5;;こっち;;kotchi;this person or way;"ini; sebelah sini";;OpenJLPT
+N5;;コップ;;koppu;a glass;gelas;;OpenJLPT
+N5;;この;;kono;this;ini;;OpenJLPT
+N5;;コピーする;;kopiisuru;to copy;"menyalin; memfotokopi";;OpenJLPT
+N5;;これ;;kore;this;ini;;OpenJLPT
+N5;;こんな;;konna;such;seperti ini;;OpenJLPT
+N5;;さあ;;saa;well…;"nah...; entahlah";;OpenJLPT
+N5;;さ来年;さらいねん;sarainen;year after next;tahun setelah tahun depan;;OpenJLPT
+N5;;しかし;;shikashi;however;"tetapi; akan tetapi";;OpenJLPT
+N5;;じゃ/じゃあ;;ja/jaa;well then…;kalau begitu;;OpenJLPT
+N5;;シャツ;;shatsu;shirt;kemeja;;OpenJLPT
+N5;;シャワー;;shawaa;shower;"pancuran; mandi pancuran";;OpenJLPT
+N5;;しょうゆ;;shouyu;soy sauce;kecap asin;;OpenJLPT
+N5;;スカート;;sukaato;skirt;rok;;OpenJLPT
+N5;;すぐに;;suguni;instantly;segera;;OpenJLPT
+N5;;ストーブ;;sutoobu;heater;pemanas ruangan;;OpenJLPT
+N5;;スプーン;;supuun;spoon;sendok;;OpenJLPT
+N5;;スポーツ;;supootsu;sport;olahraga;;OpenJLPT
+N5;;ズボン;;zubon;trousers;celana panjang;;OpenJLPT
+N5;;スリッパ;;surippa;slippers;sandal rumah;;OpenJLPT
+N5;;する;;suru;to do;melakukan;;OpenJLPT
+N5;;セーター;;seetaa;"sweater; jumper";sweter;;OpenJLPT
+N5;;せっけん;;sekken;economy;sabun;;OpenJLPT
+N5;;ゼロ;;zero;zero;nol;;OpenJLPT
+N5;;そうして/そして;;soushite/soshite;and;"lalu; dan";;OpenJLPT
+N5;;そこ;;soko;that place;"di situ; tempat itu";;OpenJLPT
+N5;;そちら;;sochira;over there;"sana; di situ (sopan)";;OpenJLPT
+N5;;そっち;;sotchi;over there;"sana; di situ";;OpenJLPT
+N5;;その;;sono;that;itu (dekat lawan bicara);;OpenJLPT
+N5;;そば;;soba;"near; beside";"dekat; di samping";;OpenJLPT
+N5;;それ;;sore;that;itu;;OpenJLPT
+N5;;それから;;sorekara;after that;"sesudah itu; lalu";;OpenJLPT
+N5;;それでは;;soredewa;in that situation;kalau begitu;;OpenJLPT
+N5;;たいへん;;taihen;very;"sangat; berat dan repot";;OpenJLPT
+N5;;たくさん;;takusan;many;banyak;;OpenJLPT
+N5;;タクシー;;takushii;taxi;taksi;;OpenJLPT
+N5;;たて;;tate;"length; height";"panjang (vertikal); tinggi";;OpenJLPT
+N5;;たばこ;;tabako;"tobacco; cigarettes";"tembakau; rokok";;OpenJLPT
+N5;;たぶん;;tabun;probably;mungkin;;OpenJLPT
+N5;;だんだん;;dandan;gradually;"lama-kelamaan; sedikit demi sedikit";;OpenJLPT
+N5;;ちゃわん;;chawan;rice bowl;"mangkuk nasi; cangkir teh";;OpenJLPT
+N5;;ちょうど;;choudo;exactly;"tepat; pas";;OpenJLPT
+N5;;ちょっと;;chotto;somewhat;"sedikit; sebentar";;OpenJLPT
+N5;;つける;;tsukeru;to turn on;"menyalakan; memasang";;OpenJLPT
+N5;;つまらない;;tsumaranai;boring;membosankan;;OpenJLPT
+N5;;テープ;;teepu;tape;"pita; kaset";;OpenJLPT
+N5;;テーブル;;teeburu;table;meja;;OpenJLPT
+N5;;テープレコーダー;;teepurekoodaa;tape recorder;alat perekam kaset;;OpenJLPT
+N5;;できる;;dekiru;to be able to;"bisa; dapat";;OpenJLPT
+N5;;テスト;;tesuto;test;"tes; ujian";;OpenJLPT
+N5;;では;;dewa;with that...;kalau begitu;;OpenJLPT
+N5;;デパート;;depaato;department store;toko serba ada;;OpenJLPT
+N5;;でも;;demo;but;"tetapi; bahkan";;OpenJLPT
+N5;;テレビ;;terebi;television;televisi;;OpenJLPT
+N5;;ドア;;doa;Western style door;pintu (gaya Barat);;OpenJLPT
+N5;;トイレ;;toire;toilet;toilet;;OpenJLPT
+N5;;どう;;dou;"how; in what way";bagaimana;;OpenJLPT
+N5;;どうして;;doushite;for what reason;mengapa;;OpenJLPT
+N5;;どうぞ;;douzo;please;silakan;;OpenJLPT
+N5;;どうも;;doumo;thanks;"terima kasih; sangat";;OpenJLPT
+N5;;どこ;;doko;where;di mana;;OpenJLPT
+N5;;どちら;;dochira;which of two;"yang mana (dari dua); arah mana (sopan)";;OpenJLPT
+N5;;どっち;;dotchi;which;yang mana (dari dua);;OpenJLPT
+N5;;とても;;totemo;very;sangat;;OpenJLPT
+N5;;どなた;;donata;who;siapa (sopan);;OpenJLPT
+N5;;どの;;dono;which;yang mana;;OpenJLPT
+N5;;とり肉;とりにく;toriniku;chicken meat;daging ayam;;OpenJLPT
+N5;;どれ;;dore;which (of three or more);yang mana (dari tiga atau lebih);;OpenJLPT
+N5;;ナイフ;;naifu;knife;pisau;;OpenJLPT
+N5;;なぜ;;naze;why;mengapa;;OpenJLPT
+N5;;など;;nado;et cetera;dan sebagainya;;OpenJLPT
+N5;;なる;;naru;to become;menjadi;;OpenJLPT
+N5;;ニュース;;nyuusu;news;berita;;OpenJLPT
+N5;;ネクタイ;;nekutai;"tie; necktie";dasi;;OpenJLPT
+N5;;ノート;;nooto;"notebook; exercise book";buku catatan;;OpenJLPT
+N5;;パーティー;;paatii;party;pesta;;OpenJLPT
+N5;;はい;;hai;yes;ya;;OpenJLPT
+N5;;はく;;haku;"to wear; to put on trousers";memakai (celana, sepatu);;OpenJLPT
+N5;;はし;;hashi;chopsticks;sumpit;;OpenJLPT
+N5;;バス;;basu;bus;bus;;OpenJLPT
+N5;;バター;;bataa;butter;mentega;;OpenJLPT
+N5;;パン;;pan;bread;roti;;OpenJLPT
+N5;;ハンカチ;;hankachi;handkerchief;saputangan;;OpenJLPT
+N5;;フィルム;;firumu;roll of film;rol film;;OpenJLPT
+N5;;プール;;puuru;swimming pool;kolam renang;;OpenJLPT
+N5;;フォーク;;fooku;fork;garpu;;OpenJLPT
+N5;;ふろ;;furo;bath;"bak mandi; mandi air hangat";;OpenJLPT
+N5;;ページ;;peeji;page;halaman;;OpenJLPT
+N5;;ベッド;;beddo;bed;tempat tidur;;OpenJLPT
+N5;;ペット;;petto;pet;hewan peliharaan;;OpenJLPT
+N5;;ペン;;pen;pen;pena;;OpenJLPT
+N5;;ボールペン;;boorupen;ball-point pen;pulpen;;OpenJLPT
+N5;;ほか;;hoka;"other; the rest";"lain; selain itu";;OpenJLPT
+N5;;ポケット;;poketto;pocket;saku;;OpenJLPT
+N5;;ポスト;;posuto;post;kotak pos;;OpenJLPT
+N5;;ボタン;;botan;button;"kancing; tombol";;OpenJLPT
+N5;;ホテル;;hoteru;hotel;hotel;;OpenJLPT
+N5;;ほんとう;;hontou;truth;"kebenaran; sungguh";;OpenJLPT
+N5;;まずい;;mazui;unpleasant;tidak enak;;OpenJLPT
+N5;;また;;mata;"again; and";"lagi; dan juga";;OpenJLPT
+N5;;まだ;;mada;"yet; still";"masih; belum";;OpenJLPT
+N5;;まっすぐ;;massugu;"straight ahead; direct";"lurus; langsung";;OpenJLPT
+N5;;マッチ;;matchi;match;korek api;;OpenJLPT
+N5;;みんな;;minna;everyone;semuanya;;OpenJLPT
+N5;;メートル;;meetoru;metre;meter;;OpenJLPT
+N5;;もう;;mou;already;"sudah; lagi";;OpenJLPT
+N5;;もう一度;もういちど;mouichido;again;sekali lagi;;OpenJLPT
+N5;;もっと;;motto;more;lebih (banyak);;OpenJLPT
+N5;;やる;;yaru;to do;"melakukan; memberi";;OpenJLPT
+N5;;ゆっくりと;;yukkurito;slowly;perlahan-lahan;;OpenJLPT
+N5;;よく;;yoku;"often; well";"sering; dengan baik";;OpenJLPT
+N5;;より、ほう;;yori, hou;Used for comparison.;pola perbandingan (lebih ... daripada ...);;OpenJLPT
+N5;;ラジオ;;rajio;radio;radio;;OpenJLPT
+N5;;ラジカセ / ラジオカセット;;rajikase/rajiokasetto;radio cassette player;radio kaset;;OpenJLPT
+N5;;りっぱ;;rippa;splendid;"hebat; megah";;OpenJLPT
+N5;;レコード;;rekoodo;record;"piringan hitam; rekaman";;OpenJLPT
+N5;;レストラン;;resutoran;restaurant;restoran;;OpenJLPT
+N5;;ワイシャツ;;waishatsu;business shirt;kemeja kerja;;OpenJLPT
+N5;;悪い;わるい;warui;bad;"buruk; jelek";;OpenJLPT
+N5;;飴;あめ;ame;candy;permen;;OpenJLPT
+N5;;安い;やすい;yasui;cheap;murah;;OpenJLPT
+N5;;暗い;くらい;kurai;gloomy;"gelap; suram";;OpenJLPT
+N5;;意味;いみ;imi;meaning;"arti; makna";;OpenJLPT
+N5;;易しい;やさしい;yasashii;"easy; simple";"mudah; sederhana";;OpenJLPT
+N5;;違う;ちがう;chigau;to differ;"berbeda; salah";;OpenJLPT
+N5;;医者;いしゃ;isha;medical doctor;dokter;;OpenJLPT
+N5;;一;いち;ichi;one;satu;;OpenJLPT
+N5;;一つ;ひとつ;hitotsu;one;satu (buah);;OpenJLPT
+N5;;一月;ひとつき;hitotsuki;one month;satu bulan;;OpenJLPT
+N5;;一昨日;おととい;ototoi;day before yesterday;kemarin lusa;;OpenJLPT
+N5;;一昨年;おととし;ototoshi;year before last;dua tahun lalu;;OpenJLPT
+N5;;一緒;いっしょ;issho;together;bersama;;OpenJLPT
+N5;;一人;ひとり;hitori;one person;satu orang;;OpenJLPT
+N5;;一日;いちにち;ichinichi;"(1) one day; (2) first of month";"satu hari; tanggal satu";;OpenJLPT
+N5;;引く;ひく;hiku;to pull;menarik;;OpenJLPT
+N5;;飲み物;のみもの;nomimono;a drink;minuman;;OpenJLPT
+N5;;飲む;のむ;nomu;to drink;minum;;OpenJLPT
+N5;;右;みぎ;migi;right side;kanan;;OpenJLPT
+N5;;雨;あめ;ame;rain;hujan;;OpenJLPT
+N5;;映画;えいが;eiga;movie;film;;OpenJLPT
+N5;;映画館;えいがかん;eigakan;cinema;bioskop;;OpenJLPT
+N5;;泳ぐ;およぐ;oyogu;to swim;berenang;;OpenJLPT
+N5;;英語;えいご;eigo;English language;bahasa Inggris;;OpenJLPT
+N5;;駅;えき;eki;station;stasiun;;OpenJLPT
+N5;;遠い;とおい;tooi;far;jauh;;OpenJLPT
+N5;;鉛筆;えんぴつ;enpitsu;pencil;pensil;;OpenJLPT
+N5;;塩;しお;shio;salt;garam;;OpenJLPT
+N5;;汚い;きたない;kitanai;dirty;kotor;;OpenJLPT
+N5;;奥さん;おくさん;okusan;(honorable) wife;istri (orang lain, hormat);;OpenJLPT
+N5;;押す;おす;osu;"to push; to stamp something";"mendorong; menekan; mencap";;OpenJLPT
+N5;;横;よこ;yoko;"beside; side; width";"samping; lebar";;OpenJLPT
+N5;;黄色;きいろ;kiiro;yellow;kuning;;OpenJLPT
+N5;;黄色い;きいろい;kiiroi;yellow;kuning;;OpenJLPT
+N5;;温い;ぬるい;nurui;luke warm;"suam-suam; kurang panas";;OpenJLPT
+N5;;音楽;おんがく;ongaku;music;musik;;OpenJLPT
+N5;;下;した;shita;below;bawah;;OpenJLPT
+N5;;下手;へた;heta;unskillful;"tidak pandai; kurang mahir";;OpenJLPT
+N5;;何;なん/なに;nan/nani;what;apa;;OpenJLPT
+N5;;夏;なつ;natsu;summer;musim panas;;OpenJLPT
+N5;;夏休み;なつやすみ;natsuyasumi;summer holiday;libur musim panas;;OpenJLPT
+N5;;家;いえ;ie;house;rumah;;OpenJLPT
+N5;;家族;かぞく;kazoku;family;keluarga;;OpenJLPT
+N5;;家庭;かてい;katei;household;"rumah tangga; keluarga";;OpenJLPT
+N5;;暇;ひま;hima;free time;waktu luang;;OpenJLPT
+N5;;果物;くだもの;kudamono;fruit;buah-buahan;;OpenJLPT
+N5;;歌;うた;uta;song;lagu;;OpenJLPT
+N5;;歌う;うたう;utau;to sing;menyanyi;;OpenJLPT
+N5;;火曜日;かようび;kayoubi;Tuesday;hari Selasa;;OpenJLPT
+N5;;花;はな;hana;flower;bunga;;OpenJLPT
+N5;;花瓶;かびん;kabin;a vase;vas bunga;;OpenJLPT
+N5;;荷物;にもつ;nimotsu;luggage;barang bawaan;;OpenJLPT
+N5;;会う;あう;au;to meet;bertemu;;OpenJLPT
+N5;;会社;かいしゃ;kaisha;company;perusahaan;;OpenJLPT
+N5;;海;うみ;umi;sea;laut;;OpenJLPT
+N5;;灰皿;はいざら;haizara;ashtray;asbak;;OpenJLPT
+N5;;皆さん;みなさん;minasan;everyone;"semuanya; hadirin";;OpenJLPT
+N5;;絵;え;e;picture;"gambar; lukisan";;OpenJLPT
+N5;;開く;あく;aku;"to open; to become open";"terbuka; membuka";;OpenJLPT
+N5;;開ける;あける;akeru;to open;membuka;;OpenJLPT
+N5;;階段;かいだん;kaidan;stairs;tangga;;OpenJLPT
+N5;;外;そと;soto;outside;luar;;OpenJLPT
+N5;;外国;がいこく;gaikoku;foreign country;luar negeri;;OpenJLPT
+N5;;外国人;がいこくじん;gaikokujin;foreigner;orang asing;;OpenJLPT
+N5;;覚える;おぼえる;oboeru;to remember;"mengingat; menghafal";;OpenJLPT
+N5;;角;かど;kado;a corner;"sudut; tikungan";;OpenJLPT
+N5;;学校;がっこう;gakkou;school;sekolah;;OpenJLPT
+N5;;学生;がくせい;gakusei;student;"pelajar; mahasiswa";;OpenJLPT
+N5;;楽しい;たのしい;tanoshii;enjoyable;menyenangkan;;OpenJLPT
+N5;;寒い;さむい;samui;cold;dingin;;OpenJLPT
+N5;;漢字;かんじ;kanji;Chinese character;huruf kanji;;OpenJLPT
+N5;;甘い;あまい;amai;sweet;manis;;OpenJLPT
+N5;;丸い/円い;まるい;marui;"round; circular";bulat;;OpenJLPT
+N5;;眼鏡;めがね;megane;glasses;kacamata;;OpenJLPT
+N5;;危ない;あぶない;abunai;dangerous;berbahaya;;OpenJLPT
+N5;;机;つくえ;tsukue;desk;meja belajar;;OpenJLPT
+N5;;帰る;かえる;kaeru;to go back;pulang;;OpenJLPT
+N5;;起きる;おきる;okiru;to get up;bangun;;OpenJLPT
+N5;;喫茶店;きっさてん;kissaten;coffee lounge;kedai kopi;;OpenJLPT
+N5;;休み;やすみ;yasumi;"rest; holiday";"istirahat; libur";;OpenJLPT
+N5;;休む;やすむ;yasumu;to rest;"beristirahat; libur";;OpenJLPT
+N5;;吸う;すう;suu;"to smoke; to suck";"merokok; menghisap";;OpenJLPT
+N5;;牛肉;ぎゅうにく;gyuuniku;beef;daging sapi;;OpenJLPT
+N5;;牛乳;ぎゅうにゅう;gyuunyuu;milk;susu sapi;;OpenJLPT
+N5;;去年;きょねん;kyonen;last year;tahun lalu;;OpenJLPT
+N5;;居る;いる;iru;"to be; to have (used for people and animals)";ada (orang atau hewan);;OpenJLPT
+N5;;魚;さかな;sakana;fish;ikan;;OpenJLPT
+N5;;強い;つよい;tsuyoi;powerful;kuat;;OpenJLPT
+N5;;教える;おしえる;oshieru;"to teach; to tell";"mengajar; memberi tahu";;OpenJLPT
+N5;;教室;きょうしつ;kyoushitsu;classroom;ruang kelas;;OpenJLPT
+N5;;橋;はし;hashi;bridge;jembatan;;OpenJLPT
+N5;;狭い;せまい;semai;narrow;sempit;;OpenJLPT
+N5;;曲る;まがる;magaru;"to turn; to bend";"berbelok; membengkok";;OpenJLPT
+N5;;勤める;つとめる;tsutomeru;to work for someone;bekerja (di suatu tempat);;OpenJLPT
+N5;;近い;ちかい;chikai;near;dekat;;OpenJLPT
+N5;;近く;ちかく;chikaku;near;"dekat; sekitar";;OpenJLPT
+N5;;金曜日;きんようび;kin'youbi;Friday;hari Jumat;;OpenJLPT
+N5;;銀行;ぎんこう;ginkou;bank;bank;;OpenJLPT
+N5;;九;きゅう / く;kyuu/ku;nine;sembilan;;OpenJLPT
+N5;;九つ;ここのつ;kokonotsu;nine;sembilan (buah);;OpenJLPT
+N5;;九日;ここのか;kokonoka;"nine days; ninth day";"tanggal sembilan; sembilan hari";;OpenJLPT
+N5;;空;そら;sora;sky;langit;;OpenJLPT
+N5;;靴;くつ;kutsu;shoes;sepatu;;OpenJLPT
+N5;;靴下;くつした;kutsushita;socks;kaus kaki;;OpenJLPT
+N5;;兄;あに;ani;(humble) older brother;kakak laki-laki (milik sendiri);;OpenJLPT
+N5;;兄弟;きょうだい;kyoudai;(humble) siblings;saudara kandung;;OpenJLPT
+N5;;警官;けいかん;keikan;policeman;polisi;;OpenJLPT
+N5;;軽い;かるい;karui;light;ringan;;OpenJLPT
+N5;;結構;けっこう;kekkou;"splendid; enough";"bagus; cukup";;OpenJLPT
+N5;;結婚;けっこん;kekkon;marriage;pernikahan;;OpenJLPT
+N5;;月曜日;げつようび;getsuyoubi;Monday;hari Senin;;OpenJLPT
+N5;;嫌;いや;iya;unpleasant;"tidak suka; menjijikkan";;OpenJLPT
+N5;;嫌い;きらい;kirai;hate;"benci; tidak suka";;OpenJLPT
+N5;;建物;たてもの;tatemono;building;"bangunan; gedung";;OpenJLPT
+N5;;犬;いぬ;inu;dog;anjing;;OpenJLPT
+N5;;見せる;みせる;miseru;to show;menunjukkan;;OpenJLPT
+N5;;見る 観る;みる;miru;"to see; to watch";"melihat; menonton";;OpenJLPT
+N5;;元気;げんき;genki;"health; vitality";"sehat; bersemangat";;OpenJLPT
+N5;;玄関;げんかん;genkan;entry hall;pintu masuk rumah (genkan);;OpenJLPT
+N5;;言う;いう;iu;to say;berkata;;OpenJLPT
+N5;;言葉;ことば;kotoba;"word; language";"kata; bahasa";;OpenJLPT
+N5;;古い;ふるい;furui;old (not used for people);"tua; lama (bukan untuk orang)";;OpenJLPT
+N5;;呼ぶ;よぶ;yobu;"to call out; to invite";"memanggil; mengundang";;OpenJLPT
+N5;;戸;と;to;Japanese style door;pintu (gaya Jepang);;OpenJLPT
+N5;;五;ご;go;five;lima;;OpenJLPT
+N5;;五つ;いつつ;itsutsu;five;lima (buah);;OpenJLPT
+N5;;五日;いつか;itsuka;"five days; fifth day";"tanggal lima; lima hari";;OpenJLPT
+N5;;午後;ごご;gogo;afternoon;sore (setelah tengah hari);;OpenJLPT
+N5;;午前;ごぜん;gozen;morning;pagi (sebelum tengah hari);;OpenJLPT
+N5;;後;あと;ato;afterwards;"setelah; nanti";;OpenJLPT
+N5;;後ろ;うしろ;ushiro;behind;belakang;;OpenJLPT
+N5;;御飯;ごはん;gohan;"cooked rice; meal";"nasi; makan";;OpenJLPT
+N5;;交差点;こうさてん;kousaten;intersection;persimpangan;;OpenJLPT
+N5;;交番;こうばん;kouban;police box;pos polisi;;OpenJLPT
+N5;;公園;こうえん;kouen;park;taman;;OpenJLPT
+N5;;厚い;あつい;atsui;"kind; deep; thick";"tebal; ramah";;OpenJLPT
+N5;;口;くち;kuchi;"mouth; opening";"mulut; pintu masuk";;OpenJLPT
+N5;;向こう;むこう;mukou;over there;"seberang; sana";;OpenJLPT
+N5;;好き;すき;suki;likeable;suka;;OpenJLPT
+N5;;広い;ひろい;hiroi;"spacious; wide";"luas; lebar";;OpenJLPT
+N5;;紅茶;こうちゃ;koucha;black tea;teh hitam;;OpenJLPT
+N5;;行く;いく;iku;to go;pergi;;OpenJLPT
+N5;;降りる;おりる;oriru;"to get off; to descend";"turun; keluar (dari kendaraan)";;OpenJLPT
+N5;;降る;ふる;furu;"to fall; e.g. rain or snow";turun (hujan atau salju);;OpenJLPT
+N5;;高い;たかい;takai;"tall; expensive";"tinggi; mahal";;OpenJLPT
+N5;;国;くに;kuni;country;negara;;OpenJLPT
+N5;;黒;くろ;kuro;black;hitam;;OpenJLPT
+N5;;黒い;くろい;kuroi;black;hitam;;OpenJLPT
+N5;;今;いま;ima;now;sekarang;;OpenJLPT
+N5;;今月;こんげつ;kongetsu;this month;bulan ini;;OpenJLPT
+N5;;今週;こんしゅう;konshuu;this week;minggu ini;;OpenJLPT
+N5;;今朝;けさ;kesa;this morning;pagi ini;;OpenJLPT
+N5;;今日;きょう;kyou;today;hari ini;;OpenJLPT
+N5;;今年;ことし;kotoshi;this year;tahun ini;;OpenJLPT
+N5;;今晩;こんばん;konban;this evening;malam ini;;OpenJLPT
+N5;;困る;こまる;komaru;to be worried;"kesulitan; bingung";;OpenJLPT
+N5;;左;ひだり;hidari;left hand side;kiri;;OpenJLPT
+N5;;差す;さす;sasu;"to stretch out hands; to raise an umbrella";"mengulurkan; membuka payung";;OpenJLPT
+N5;;砂糖;さとう;satou;sugar;gula;;OpenJLPT
+N5;;座る;すわる;suwaru;to sit;duduk;;OpenJLPT
+N5;;細い;ほそい;hosoi;thin;"kurus; ramping";;OpenJLPT
+N5;;財布;さいふ;saifu;wallet;dompet;;OpenJLPT
+N5;;咲く;さく;saku;to bloom;mekar;;OpenJLPT
+N5;;作る;つくる;tsukuru;to make;membuat;;OpenJLPT
+N5;;作文;さくぶん;sakubun;"composition; writing";karangan;;OpenJLPT
+N5;;昨日;きのう;kinou;yesterday;kemarin;;OpenJLPT
+N5;;昨夜;ゆうべ;yuube;last night;tadi malam;;OpenJLPT
+N5;;撮る;とる;toru;to take a photo or record a film;"memotret; merekam";;OpenJLPT
+N5;;雑誌;ざっし;zasshi;magazine;majalah;;OpenJLPT
+N5;;三;さん;san;three;tiga;;OpenJLPT
+N5;;三つ;みっつ;mittsu;three;tiga (buah);;OpenJLPT
+N5;;三日;みっか;mikka;"three days; third day of the month";"tanggal tiga; tiga hari";;OpenJLPT
+N5;;傘;かさ;kasa;umbrella;payung;;OpenJLPT
+N5;;山;やま;yama;mountain;gunung;;OpenJLPT
+N5;;散歩;さんぽする;sanposuru;to stroll;berjalan-jalan;;OpenJLPT
+N5;;仕事;しごと;shigoto;job;pekerjaan;;OpenJLPT
+N5;;使う;つかう;tsukau;to use;menggunakan;;OpenJLPT
+N5;;四;し / よん;shi/yon;four;empat;;OpenJLPT
+N5;;四つ;よっつ;yottsu;four;empat (buah);;OpenJLPT
+N5;;四日;よっか;yokka;"four days; fouth day of the month";"tanggal empat; empat hari";;OpenJLPT
+N5;;始まる;はじまる;hajimaru;to begin;dimulai;;OpenJLPT
+N5;;姉;あね;ane;(humble) older sister;kakak perempuan (milik sendiri);;OpenJLPT
+N5;;子供;こども;kodomo;child;anak;;OpenJLPT
+N5;;止まる;とまる;tomaru;to come to a halt;berhenti;;OpenJLPT
+N5;;死ぬ;しぬ;shinu;to die;mati;;OpenJLPT
+N5;;私;わたくし;watakushi;"(humble) I; myself";saya (sopan);;OpenJLPT
+N5;;紙;かみ;kami;paper;kertas;;OpenJLPT
+N5;;歯;は;ha;tooth;gigi;;OpenJLPT
+N5;;字引;じびき;jibiki;dictionary;kamus;;OpenJLPT
+N5;;持つ;もつ;motsu;to hold;"memegang; membawa";;OpenJLPT
+N5;;時々;ときどき;tokidoki;sometimes;kadang-kadang;;OpenJLPT
+N5;;時間;じかん;jikan;time;waktu;;OpenJLPT
+N5;;時計;とけい;tokei;"watch; clock";jam;;OpenJLPT
+N5;;次;つぎ;tsugi;next;berikutnya;;OpenJLPT
+N5;;耳;みみ;mimi;ear;telinga;;OpenJLPT
+N5;;自転車;じてんしゃ;jitensha;bicycle;sepeda;;OpenJLPT
+N5;;自動車;じどうしゃ;jidousha;automobile;mobil;;OpenJLPT
+N5;;自分;じぶん;jibun;oneself;diri sendiri;;OpenJLPT
+N5;;辞書;じしょ;jisho;dictionary;kamus;;OpenJLPT
+N5;;七;しち / なな;shichi/nana;seven;tujuh;;OpenJLPT
+N5;;七つ;ななつ;nanatsu;seven;tujuh (buah);;OpenJLPT
+N5;;七日;なのか;nanoka;"seven days; the seventh day";"tanggal tujuh; tujuh hari";;OpenJLPT
+N5;;質問;しつもん;shitsumon;question;pertanyaan;;OpenJLPT
+N5;;写真;しゃしん;shashin;photograph;foto;;OpenJLPT
+N5;;車;くるま;kuruma;"car; vehicle";"mobil; kendaraan";;OpenJLPT
+N5;;借りる;かりる;kariru;to borrow;meminjam;;OpenJLPT
+N5;;若い;わかい;wakai;young;muda;;OpenJLPT
+N5;;弱い;よわい;yowai;weak;lemah;;OpenJLPT
+N5;;取る;とる;toru;to take something;mengambil;;OpenJLPT
+N5;;手;て;te;hand;tangan;;OpenJLPT
+N5;;手紙;てがみ;tegami;letter;surat;;OpenJLPT
+N5;;授業;じゅぎょう;jugyou;"lesson; class work";"pelajaran; kelas";;OpenJLPT
+N5;;秋;あき;aki;autumn;musim gugur;;OpenJLPT
+N5;;終る;おわる;owaru;to finish;selesai;;OpenJLPT
+N5;;習う;ならう;narau;to learn;belajar (dari guru);;OpenJLPT
+N5;;住む;すむ;sumu;to live in;tinggal;;OpenJLPT
+N5;;十;じゅう とお;juu too;ten;sepuluh;;OpenJLPT
+N5;;十日;とおか;tooka;"ten days; the tenth day";"tanggal sepuluh; sepuluh hari";;OpenJLPT
+N5;;重い;おもい;omoi;heavy;berat;;OpenJLPT
+N5;;宿題;しゅくだい;shukudai;homework;pekerjaan rumah;;OpenJLPT
+N5;;出かける;でかける;dekakeru;to go out;pergi keluar;;OpenJLPT
+N5;;出す;だす;dasu;to put out;mengeluarkan;;OpenJLPT
+N5;;出る;でる;deru;"to appear; to leave";"keluar; muncul";;OpenJLPT
+N5;;出口;でぐち;deguchi;exit;pintu keluar;;OpenJLPT
+N5;;春;はる;haru;spring;musim semi;;OpenJLPT
+N5;;初め/始め;はじめ;hajime;beginning;awal;;OpenJLPT
+N5;;初めて;はじめて;hajimete;for the first time;pertama kali;;OpenJLPT
+N5;;所;ところ;tokoro;place;tempat;;OpenJLPT
+N5;;暑い;あつい;atsui;hot;panas (cuaca);;OpenJLPT
+N5;;書く;かく;kaku;to write;menulis;;OpenJLPT
+N5;;女;おんな;onna;woman;perempuan;;OpenJLPT
+N5;;女の子;おんなのこ;onnanoko;girl;anak perempuan;;OpenJLPT
+N5;;小さい;ちいさい;chiisai;little;kecil;;OpenJLPT
+N5;;小さな;ちいさな;chiisana;little;kecil;;OpenJLPT
+N5;;少し;すこし;sukoshi;few;sedikit;;OpenJLPT
+N5;;少ない;すくない;sukunai;a few;sedikit (jumlah);;OpenJLPT
+N5;;消える;きえる;kieru;to disappear;"menghilang; padam";;OpenJLPT
+N5;;消す;けす;kesu;"to erase; to turn off power";"menghapus; mematikan";;OpenJLPT
+N5;;上;うえ;ue;on top of;atas;;OpenJLPT
+N5;;上げる;あげる;ageru;to give;"memberi; menaikkan";;OpenJLPT
+N5;;上手;じょうず;jouzu;skillful;pandai;;OpenJLPT
+N5;;上着;うわぎ;uwagi;jacket;jaket;;OpenJLPT
+N5;;丈夫;じょうぶ;joubu;"strong; durable";"kuat; awet";;OpenJLPT
+N5;;乗る;のる;noru;"to get on; to ride";naik;;OpenJLPT
+N5;;色;いろ;iro;colour;warna;;OpenJLPT
+N5;;食べる;たべる;taberu;to eat;makan;;OpenJLPT
+N5;;食べ物;たべもの;tabemono;food;makanan;;OpenJLPT
+N5;;食堂;しょくどう;shokudou;dining hall;"ruang makan; kantin";;OpenJLPT
+N5;;寝る;ねる;neru;"to go to bed; to sleep";tidur;;OpenJLPT
+N5;;新しい;あたらしい;atarashii;new;baru;;OpenJLPT
+N5;;新聞;しんぶん;shinbun;newspaper;koran;;OpenJLPT
+N5;;辛い;からい;karai;spicy;pedas;;OpenJLPT
+N5;;人;ひと;hito;person;orang;;OpenJLPT
+N5;;図書館;としょかん;toshokan;library;perpustakaan;;OpenJLPT
+N5;;吹く;ふく;fuku;to blow;"bertiup; meniup";;OpenJLPT
+N5;;水;みず;mizu;water;air;;OpenJLPT
+N5;;水曜日;すいようび;suiyoubi;Wednesday;hari Rabu;;OpenJLPT
+N5;;晴れ;はれ;hare;clear weather;cuaca cerah;;OpenJLPT
+N5;;晴れる;はれる;hareru;to be sunny;cerah;;OpenJLPT
+N5;;生まれる;うまれる;umareru;to be born;lahir;;OpenJLPT
+N5;;生徒;せいと;seito;pupil;murid;;OpenJLPT
+N5;;声;こえ;koe;voice;suara;;OpenJLPT
+N5;;西;にし;nishi;west;barat;;OpenJLPT
+N5;;青;あお;ao;blue;biru;;OpenJLPT
+N5;;青い;あおい;aoi;blue;biru;;OpenJLPT
+N5;;静か;しずか;shizuka;quiet;tenang;;OpenJLPT
+N5;;赤;あか;aka;red;merah;;OpenJLPT
+N5;;赤い;あかい;akai;red;merah;;OpenJLPT
+N5;;切る;きる;kiru;to cut;memotong;;OpenJLPT
+N5;;切手;きって;kitte;postage stamp;perangko;;OpenJLPT
+N5;;切符;きっぷ;kippu;ticket;tiket;;OpenJLPT
+N5;;雪;ゆき;yuki;snow;salju;;OpenJLPT
+N5;;先;さき;saki;"the future; previous";"depan; sebelumnya";;OpenJLPT
+N5;;先月;せんげつ;sengetsu;last month;bulan lalu;;OpenJLPT
+N5;;先週;せんしゅう;senshuu;last week;minggu lalu;;OpenJLPT
+N5;;先生;せんせい;sensei;"teacher; doctor";"guru; dokter";;OpenJLPT
+N5;;千;せん;sen;thousand;seribu;;OpenJLPT
+N5;;川/河;かわ;kawa;river;sungai;;OpenJLPT
+N5;;洗う;あらう;arau;to wash;mencuci;;OpenJLPT
+N5;;洗濯;せんたく;sentaku;washing;mencuci pakaian;;OpenJLPT
+N5;;前;まえ;mae;before;"depan; sebelum";;OpenJLPT
+N5;;全部;ぜんぶ;zenbu;all;semuanya;;OpenJLPT
+N5;;掃除;そうじする;soujisuru;"to clean; to sweep";"membersihkan; menyapu";;OpenJLPT
+N5;;早い;はやい;hayai;early;"awal; cepat (waktu)";;OpenJLPT
+N5;;窓;まど;mado;window;jendela;;OpenJLPT
+N5;;走る;はしる;hashiru;to run;berlari;;OpenJLPT
+N5;;足;あし;ashi;"foot; leg";kaki;;OpenJLPT
+N5;;速い;はやい;hayai;quick;cepat (kecepatan);;OpenJLPT
+N5;;村;むら;mura;village;desa;;OpenJLPT
+N5;;多い;おおい;ooi;many;banyak;;OpenJLPT
+N5;;太い;ふとい;futoi;fat;"gemuk; tebal";;OpenJLPT
+N5;;体;からだ;karada;body;tubuh;;OpenJLPT
+N5;;待つ;まつ;matsu;to wait;menunggu;;OpenJLPT
+N5;;貸す;かす;kasu;to lend;meminjamkan;;OpenJLPT
+N5;;台所;だいどころ;daidokoro;kitchen;dapur;;OpenJLPT
+N5;;大きい;おおきい;ookii;big;besar;;OpenJLPT
+N5;;大きな;おおきな;ookina;big;besar;;OpenJLPT
+N5;;大学;だいがく;daigaku;university;universitas;;OpenJLPT
+N5;;大好き;だいすき;daisuki;to be very likeable;sangat suka;;OpenJLPT
+N5;;大使館;たいしかん;taishikan;embassy;kedutaan besar;;OpenJLPT
+N5;;大丈夫;だいじょうぶ;daijoubu;all right;"tidak apa-apa; aman";;OpenJLPT
+N5;;大人;おとな;otona;adult;orang dewasa;;OpenJLPT
+N5;;大勢;おおぜい;oozei;great number of people;banyak orang;;OpenJLPT
+N5;;大切;たいせつ;taisetsu;important;"penting; berharga";;OpenJLPT
+N5;;脱ぐ;ぬぐ;nugu;to take off clothes;melepas (pakaian);;OpenJLPT
+N5;;誰;だれ;dare;who;siapa;;OpenJLPT
+N5;;短い;みじかい;mijikai;short;pendek;;OpenJLPT
+N5;;誕生日;たんじょうび;tanjoubi;birthday;ulang tahun;;OpenJLPT
+N5;;弾く;ひく;hiku;"to play an instrument with strings; including piano";memainkan (alat musik);;OpenJLPT
+N5;;暖かい;あたたかい;atatakai;warm;hangat;;OpenJLPT
+N5;;男;おとこ;otoko;man;laki-laki;;OpenJLPT
+N5;;男の子;おとこのこ;otokonoko;boy;anak laki-laki;;OpenJLPT
+N5;;知る;しる;shiru;to know;"tahu; mengenal";;OpenJLPT
+N5;;地下鉄;ちかてつ;chikatetsu;underground train;kereta bawah tanah;;OpenJLPT
+N5;;地図;ちず;chizu;map;peta;;OpenJLPT
+N5;;池;いけ;ike;pond;kolam;;OpenJLPT
+N5;;置く;おく;oku;to put;meletakkan;;OpenJLPT
+N5;;遅い;おそい;osoi;"late; slow";"terlambat; lambat";;OpenJLPT
+N5;;茶色;ちゃいろ;chairo;brown;cokelat;;OpenJLPT
+N5;;着く;つく;tsuku;to arrive at;tiba;;OpenJLPT
+N5;;着る;きる;kiru;to put on from the shoulders down;memakai (pakaian);;OpenJLPT
+N5;;中;なか;naka;middle;"tengah; dalam";;OpenJLPT
+N5;;昼;ひる;hiru;"noon; daytime";siang;;OpenJLPT
+N5;;昼御飯;ひるごはん;hirugohan;midday meal;makan siang;;OpenJLPT
+N5;;朝;あさ;asa;morning;pagi;;OpenJLPT
+N5;;朝御飯;あさごはん;asagohan;breakfast;sarapan;;OpenJLPT
+N5;;町;まち;machi;"town; city";"kota kecil; kota";;OpenJLPT
+N5;;長い;ながい;nagai;long;panjang;;OpenJLPT
+N5;;鳥;とり;tori;bird;burung;;OpenJLPT
+N5;;痛い;いたい;itai;painful;"sakit; nyeri";;OpenJLPT
+N5;;低い;ひくい;hikui;"short; low";"rendah; pendek";;OpenJLPT
+N5;;庭;にわ;niwa;garden;"kebun; halaman";;OpenJLPT
+N5;;弟;おとうと;otouto;younger brother;adik laki-laki (milik sendiri);;OpenJLPT
+N5;;締める;しめる;shimeru;to tie;"mengikat; mengencangkan";;OpenJLPT
+N5;;天気;てんき;tenki;weather;cuaca;;OpenJLPT
+N5;;店;みせ;mise;shop;toko;;OpenJLPT
+N5;;貼る;はる;haru;to stick;menempel;;OpenJLPT
+N5;;電気;でんき;denki;"electricity; electric light";"listrik; lampu";;OpenJLPT
+N5;;電車;でんしゃ;densha;electric train;kereta listrik;;OpenJLPT
+N5;;電話;でんわ;denwa;telephone;telepon;;OpenJLPT
+N5;;渡す;わたす;watasu;to hand over;menyerahkan;;OpenJLPT
+N5;;渡る;わたる;wataru;to go across;menyeberang;;OpenJLPT
+N5;;登る;のぼる;noboru;to climb;mendaki;;OpenJLPT
+N5;;土曜日;どようび;doyoubi;Saturday;hari Sabtu;;OpenJLPT
+N5;;冬;ふゆ;fuyu;winter;musim dingin;;OpenJLPT
+N5;;東;ひがし;higashi;east;timur;;OpenJLPT
+N5;;答える;こたえる;kotaeru;to answer;menjawab;;OpenJLPT
+N5;;頭;あたま;atama;head;kepala;;OpenJLPT
+N5;;働く;はたらく;hataraku;to work;bekerja;;OpenJLPT
+N5;;動物;どうぶつ;doubutsu;animal;hewan;;OpenJLPT
+N5;;同じ;おなじ;onaji;same;sama;;OpenJLPT
+N5;;道;みち;michi;street;jalan;;OpenJLPT
+N5;;読む;よむ;yomu;to read;membaca;;OpenJLPT
+N5;;豚肉;ぶたにく;butaniku;pork;daging babi;;OpenJLPT
+N5;;曇り;くもり;kumori;cloudy weather;cuaca berawan;;OpenJLPT
+N5;;曇る;くもる;kumoru;"to become cloudy; to become dim";"berawan; menjadi buram";;OpenJLPT
+N5;;南;みなみ;minami;south;selatan;;OpenJLPT
+N5;;難しい;むずかしい;muzukashii;difficult;sulit;;OpenJLPT
+N5;;二;に;ni;two;dua;;OpenJLPT
+N5;;二つ;ふたつ;futatsu;two;dua (buah);;OpenJLPT
+N5;;二十歳;はたち;hatachi;"20 years old; 20th year";berumur 20 tahun;;OpenJLPT
+N5;;二十日;はつか;hatsuka;"twenty days; twentieth";"tanggal dua puluh; dua puluh hari";;OpenJLPT
+N5;;二人;ふたり;futari;two people;dua orang;;OpenJLPT
+N5;;二日;ふつか;futsuka;"two days; second day of the month";"tanggal dua; dua hari";;OpenJLPT
+N5;;賑やか;にぎやか;nigiyaka;"bustling; busy";ramai;;OpenJLPT
+N5;;肉;にく;niku;meat;daging;;OpenJLPT
+N5;;日曜日;にちようび;nichiyoubi;Sunday;hari Minggu;;OpenJLPT
+N5;;入る;はいる;hairu;"to enter; to contain";"masuk; memuat";;OpenJLPT
+N5;;入れる;いれる;ireru;to put in;memasukkan;;OpenJLPT
+N5;;入口;いりぐち;iriguchi;entrance;pintu masuk;;OpenJLPT
+N5;;猫;ねこ;neko;cat;kucing;;OpenJLPT
+N5;;熱い;あつい;atsui;hot to the touch;panas (saat disentuh);;OpenJLPT
+N5;;年;とし;toshi;year;tahun;;OpenJLPT
+N5;;背;せ;se;"height; stature";"tinggi badan; punggung";;OpenJLPT
+N5;;背広;せびろ;sebiro;business suit;setelan jas;;OpenJLPT
+N5;;買い物;かいもの;kaimono;shopping;belanja;;OpenJLPT
+N5;;買う;かう;kau;to buy;membeli;;OpenJLPT
+N5;;売る;うる;uru;to sell;menjual;;OpenJLPT
+N5;;伯父/叔父;おじいさん;ojiisan;"grandfather; male senior citizen";"kakek; pria lanjut usia";;OpenJLPT
+N5;;伯母さん/叔母さん;おばさん;obasan;aunt;"bibi; tante";;OpenJLPT
+N5;;白;しろ;shiro;white;putih;;OpenJLPT
+N5;;白い;しろい;shiroi;white;putih;;OpenJLPT
+N5;;薄い;うすい;usui;"thin; weak";"tipis; encer";;OpenJLPT
+N5;;箱;はこ;hako;box;kotak;;OpenJLPT
+N5;;八;はち;hachi;eight;delapan;;OpenJLPT
+N5;;八つ;やっつ;yattsu;eight;delapan (buah);;OpenJLPT
+N5;;八日;ようか;youka;"eight days; eighth day of the month";"tanggal delapan; delapan hari";;OpenJLPT
+N5;;八百屋;やおや;yaoya;greengrocer;penjual sayur;;OpenJLPT
+N5;;半;はん;han;half;setengah;;OpenJLPT
+N5;;半分;はんぶん;hanbun;half minute;separuh;;OpenJLPT
+N5;;煩い;うるさい;urusai;"noisy; annoying";"berisik; mengganggu";;OpenJLPT
+N5;;晩;ばん;ban;evening;malam;;OpenJLPT
+N5;;晩御飯;ばんごはん;bangohan;evening meal;makan malam;;OpenJLPT
+N5;;番号;ばんごう;bangou;number;nomor;;OpenJLPT
+N5;;疲れる;つかれる;tsukareru;to get tired;lelah;;OpenJLPT
+N5;;飛ぶ;とぶ;tobu;"to fly; to hop";"terbang; melompat";;OpenJLPT
+N5;;飛行機;ひこうき;hikouki;aeroplane;pesawat terbang;;OpenJLPT
+N5;;鼻;はな;hana;nose;hidung;;OpenJLPT
+N5;;百;ひゃく;hyaku;hundred;seratus;;OpenJLPT
+N5;;病院;びょういん;byouin;hospital;rumah sakit;;OpenJLPT
+N5;;病気;びょうき;byouki;illness;"sakit; penyakit";;OpenJLPT
+N5;;部屋;へや;heya;room;kamar;;OpenJLPT
+N5;;封筒;ふうとう;fuutou;envelope;amplop;;OpenJLPT
+N5;;風;かぜ;kaze;wind;angin;;OpenJLPT
+N5;;風邪;かぜ;kaze;a cold;"flu; masuk angin";;OpenJLPT
+N5;;服;ふく;fuku;clothes;pakaian;;OpenJLPT
+N5;;物;もの;mono;thing;"benda; barang";;OpenJLPT
+N5;;分かる;わかる;wakaru;to be understood;mengerti;;OpenJLPT
+N5;;文章;ぶんしょう;bunshou;"sentence; text";"kalimat; tulisan";;OpenJLPT
+N5;;聞く;きく;kiku;"to hear; to listen to; to ask";"mendengar; bertanya";;OpenJLPT
+N5;;並ぶ;ならぶ;narabu;"to line up; to stand in a line";berbaris;;OpenJLPT
+N5;;並べる;ならべる;naraberu;"to line up; to set up";"menyusun; menjajarkan";;OpenJLPT
+N5;;閉まる;しまる;shimaru;"to close; to be closed";tertutup;;OpenJLPT
+N5;;閉める;しめる;shimeru;to close something;menutup;;OpenJLPT
+N5;;辺;へん;hen;area;"sekitar; daerah";;OpenJLPT
+N5;;返す;かえす;kaesu;to return something;mengembalikan;;OpenJLPT
+N5;;便利;べんり;benri;"useful; convenient";"praktis; mudah";;OpenJLPT
+N5;;勉強;べんきょうする;benkyousuru;to study;belajar;;OpenJLPT
+N5;;歩く;あるく;aruku;to walk;berjalan;;OpenJLPT
+N5;;方;かた;kata;"person; way of doing";"orang (sopan); cara";;OpenJLPT
+N5;;帽子;ぼうし;boushi;hat;topi;;OpenJLPT
+N5;;忘れる;わすれる;wasureru;to forget;lupa;;OpenJLPT
+N5;;忙しい;いそがしい;isogashii;"busy; irritated";sibuk;;OpenJLPT
+N5;;北;きた;kita;north;utara;;OpenJLPT
+N5;;本;ほん;hon;book;buku;;OpenJLPT
+N5;;本棚;ほんだな;hondana;bookshelves;rak buku;;OpenJLPT
+N5;;磨く;みがく;migaku;"to brush teeth; to polish";"menyikat (gigi); menggosok";;OpenJLPT
+N5;;妹;いもうと;imouto;(humble) younger sister;adik perempuan (milik sendiri);;OpenJLPT
+N5;;毎月;まいげつ/まいつき;maigetsu/maitsuki;every month;setiap bulan;;OpenJLPT
+N5;;毎週;まいしゅう;maishuu;every week;setiap minggu;;OpenJLPT
+N5;;毎朝;まいあさ;maiasa;every morning;setiap pagi;;OpenJLPT
+N5;;毎日;まいにち;mainichi;every day;setiap hari;;OpenJLPT
+N5;;毎年;まいねん/まいとし;mainen/maitoshi;every year;setiap tahun;;OpenJLPT
+N5;;毎晩;まいばん;maiban;every night;setiap malam;;OpenJLPT
+N5;;万;まん;man;ten thousand;sepuluh ribu;;OpenJLPT
+N5;;万年筆;まんねんひつ;mannenhitsu;fountain pen;pulpen tinta;;OpenJLPT
+N5;;無くす;なくす;nakusu;to lose something;kehilangan;;OpenJLPT
+N5;;名前;なまえ;namae;name;nama;;OpenJLPT
+N5;;明い;あかるい;akarui;bright;terang;;OpenJLPT
+N5;;明日;あした;ashita;tomorrow;besok;;OpenJLPT
+N5;;鳴く;なく;naku;"animal noise. to chirp; roar or croak etc.";"berkicau; bersuara (hewan)";;OpenJLPT
+N5;;木;き;ki;"tree; wood";"pohon; kayu";;OpenJLPT
+N5;;木曜日;もくようび;mokuyoubi;Thursday;hari Kamis;;OpenJLPT
+N5;;目;め;me;eye;mata;;OpenJLPT
+N5;;問題;もんだい;mondai;problem;"masalah; soal";;OpenJLPT
+N5;;門;もん;mon;gate;gerbang;;OpenJLPT
+N5;;夜;よる;yoru;"evening; night";malam;;OpenJLPT
+N5;;野菜;やさい;yasai;vegetable;sayuran;;OpenJLPT
+N5;;薬;くすり;kusuri;medicine;obat;;OpenJLPT
+N5;;友達;ともだち;tomodachi;friend;teman;;OpenJLPT
+N5;;有名;ゆうめい;yuumei;famous;terkenal;;OpenJLPT
+N5;;遊ぶ;あそぶ;asobu;"to play; to make a visit";"bermain; berkunjung";;OpenJLPT
+N5;;郵便局;ゆうびんきょく;yuubinkyoku;post office;kantor pos;;OpenJLPT
+N5;;夕飯;ゆうはん;yuuhan;dinner;makan malam;;OpenJLPT
+N5;;夕方;ゆうがた;yuugata;evening;sore;;OpenJLPT
+N5;;洋服;ようふく;youfuku;western-style clothes;pakaian Barat;;OpenJLPT
+N5;;葉書;はがき;hagaki;postcard;kartu pos;;OpenJLPT
+N5;;要る;いる;iru;to need;perlu;;OpenJLPT
+N5;;欲しい;ほしい;hoshii;want;ingin (punya);;OpenJLPT
+N5;;来る;くる;kuru;to come;datang;;OpenJLPT
+N5;;来月;らいげつ;raigetsu;next month;bulan depan;;OpenJLPT
+N5;;来週;らいしゅう;raishuu;next week;minggu depan;;OpenJLPT
+N5;;来年;らいねん;rainen;next year;tahun depan;;OpenJLPT
+N5;;頼む;たのむ;tanomu;to ask;"meminta; memesan";;OpenJLPT
+N5;;卵;たまご;tamago;egg;telur;;OpenJLPT
+N5;;立つ;たつ;tatsu;to stand;berdiri;;OpenJLPT
+N5;;留学生;りゅうがくせい;ryuugakusei;overseas student;pelajar asing;;OpenJLPT
+N5;;旅行;りょこう;ryokou;travel;perjalanan;;OpenJLPT
+N5;;両親;りょうしん;ryoushin;both parents;orang tua;;OpenJLPT
+N5;;料理;りょうり;ryouri;cuisine;"masakan; memasak";;OpenJLPT
+N5;;涼しい;すずしい;suzushii;refreshing;sejuk;;OpenJLPT
+N5;;緑;みどり;midori;green;hijau;;OpenJLPT
+N5;;隣;となり;tonari;next door to;"sebelah; tetangga";;OpenJLPT
+N5;;冷たい;つめたい;tsumetai;cold to the touch;dingin (saat disentuh);;OpenJLPT
+N5;;冷蔵庫;れいぞうこ;reizouko;refrigerator;kulkas;;OpenJLPT
+N5;;零;れい;rei;zero;nol;;OpenJLPT
+N5;;練習;れんしゅうする;renshuusuru;to practice;berlatih;;OpenJLPT
+N5;;廊下;ろうか;rouka;corridor;koridor;;OpenJLPT
+N5;;六;ろく;roku;six;enam;;OpenJLPT
+N5;;六つ;むっつ;muttsu;six;enam (buah);;OpenJLPT
+N5;;六日;むいか;muika;"six days; sixth day of the month";"tanggal enam; enam hari";;OpenJLPT
+N5;;話;はなし;hanashi;"talk; story";"pembicaraan; cerita";;OpenJLPT
+N5;;話す;はなす;hanasu;to speak;berbicara;;OpenJLPT
+N4;;あ;;a;Ah;ah;;OpenJLPT
+N4;;ああ;;aa;like that;seperti itu;;OpenJLPT
+N4;;あいさつする;;aisatsusuru;to greet;memberi salam;;OpenJLPT
+N4;;あかちゃん;;akachan;infant;bayi;;OpenJLPT
+N4;;アクセサリー;;akusesarii;accessory;aksesori;;OpenJLPT
+N4;;あげる;;ageru;to give;memberi;;OpenJLPT
+N4;;アジア;;ajia;Asia;Asia;;OpenJLPT
+N4;;アナウンサー;;anaunsaa;announcer;penyiar;;OpenJLPT
+N4;;アフリカ;;afurika;Africa;Afrika;;OpenJLPT
+N4;;アメリカ;;amerika;America;Amerika;;OpenJLPT
+N4;;アルコール;;arukooru;alcohol;alkohol;;OpenJLPT
+N4;;アルバイト;;arubaito;part-time job;kerja paruh waktu;;OpenJLPT
+N4;;あんな;;anna;such;seperti itu (yang jauh);;OpenJLPT
+N4;;いじめる;;ijimeru;to tease;"mengganggu; menindas";;OpenJLPT
+N4;;いただく;;itadaku;(humble) to receive;menerima (rendah hati);;OpenJLPT
+N4;;いっぱい;;ippai;full;"penuh; banyak";;OpenJLPT
+N4;;いらっしゃる;;irassharu;"(respectful) to be; to come or to go";"ada; datang; pergi (hormat)";;OpenJLPT
+N4;;うかがう;;ukagau;to visit;"berkunjung; bertanya (rendah hati)";;OpenJLPT
+N4;;うそ;;uso;a lie;bohong;;OpenJLPT
+N4;;うち;;uchi;within;"dalam; di antara";;OpenJLPT
+N4;;うまい;;umai;delicious;"enak; pandai";;OpenJLPT
+N4;;うれしい;;ureshii;glad;senang;;OpenJLPT
+N4;;うん;;un;(informal) yes;ya (akrab);;OpenJLPT
+N4;;エスカレーター;;esukareetaa;escalator;eskalator;;OpenJLPT
+N4;;おいでになる;;oideninaru;(respectful) to be;"ada; datang; pergi (hormat)";;OpenJLPT
+N4;;オートバイ;;ootobai;motorcycle;sepeda motor;;OpenJLPT
+N4;;おかげ;;okage;owing to;berkat;;OpenJLPT
+N4;;おかしい;;okashii;strange or funny;"aneh; lucu";;OpenJLPT
+N4;;おっしゃる;;ossharu;(respectful) to say;berkata (hormat);;OpenJLPT
+N4;;おつり;;otsuri;"change from purchase; balance";uang kembalian;;OpenJLPT
+N4;;おもちゃ;;omocha;toy;mainan;;OpenJLPT
+N4;;お金持ち;かねもち/おかねもち;kanemochi/okanemochi;rich man;orang kaya;;OpenJLPT
+N4;;お見舞い;おみまい;omimai;"calling on someone who is ill; enquiry";menjenguk orang sakit;;OpenJLPT
+N4;;お祭り;おまつり;omatsuri;festival;festival;;OpenJLPT
+N4;;お祝い;おいわい;oiwai;congratulation;"perayaan; ucapan selamat";;OpenJLPT
+N4;;お嬢さん;おじょうさん;ojousan;young lady;"putri (orang lain); nona";;OpenJLPT
+N4;;お宅;おたく;otaku;(polite) your house;rumah Anda (sopan);;OpenJLPT
+N4;;お土産;おみやげ;omiyage;souvenir;oleh-oleh;;OpenJLPT
+N4;;お礼;おれい;orei;expression of gratitude;ucapan terima kasih;;OpenJLPT
+N4;;カーテン;;kaaten;curtain;tirai;;OpenJLPT
+N4;;ガス;;gasu;petrol;gas;;OpenJLPT
+N4;;ガソリン;;gasorin;petrol;bensin;;OpenJLPT
+N4;;ガソリンスタンド;;gasorinsutando;petrol station;pom bensin;;OpenJLPT
+N4;;かっこう;;kakkou;appearance;"penampilan; bentuk";;OpenJLPT
+N4;;かまう;;kamau;to mind;"peduli; mempermasalahkan";;OpenJLPT
+N4;;ガラス;;garasu;a glass pane;kaca;;OpenJLPT
+N4;;きっと;;kitto;surely;pasti;;OpenJLPT
+N4;;くださる;;kudasaru;(respectful) to give;memberi (hormat);;OpenJLPT
+N4;;くれる;;kureru;to give;memberi (kepada saya);;OpenJLPT
+N4;;ケーキ;;keeki;cake;kue;;OpenJLPT
+N4;;けがする;;kegasuru;to injure;terluka;;OpenJLPT
+N4;;けれど/けれども;;keredo/keredomo;however;tetapi;;OpenJLPT
+N4;;けんかする;;kenkasuru;to quarrel;bertengkar;;OpenJLPT
+N4;;こう;;kou;this way;"begini; seperti ini";;OpenJLPT
+N4;;ごちそう;;gochisou;a feast;hidangan mewah;;OpenJLPT
+N4;;こと;;koto;"thing; matter";"hal; urusan";;OpenJLPT
+N4;;このあいだ;;konoaida;"the other day; recently";beberapa waktu lalu;;OpenJLPT
+N4;;このごろ;;konogoro;"these days; nowadays";akhir-akhir ini;;OpenJLPT
+N4;;ごみ;;gomi;rubbish;sampah;;OpenJLPT
+N4;;ごらんになる;;goranninaru;(respectful) to see;melihat (hormat);;OpenJLPT
+N4;;これから;;korekara;after this;mulai sekarang;;OpenJLPT
+N4;;コンサート;;konsaato;concert;konser;;OpenJLPT
+N4;;コンピュータ/コンピューター;;konpyuuta/konpyuutaa;computer;komputer;;OpenJLPT
+N4;;ご存じ;ごぞんじ;gozonji;"knowing; acquaintance";tahu (hormat);;OpenJLPT
+N4;;さっき;;sakki;some time ago;tadi;;OpenJLPT
+N4;;サラダ;;sarada;salad;salad;;OpenJLPT
+N4;;サンダル;;sandaru;sandal;sandal;;OpenJLPT
+N4;;サンドイッチ;;sandoitchi;sandwich;sandwich;;OpenJLPT
+N4;;さ来月;さらいげつ;saraigetsu;the month after next;dua bulan lagi;;OpenJLPT
+N4;;さ来週;さらいしゅう;saraishuu;the week after next;dua minggu lagi;;OpenJLPT
+N4;;しかる;;shikaru;a particular;memarahi;;OpenJLPT
+N4;;しっかり;;shikkari;"firmly; steadily";"dengan kuat; teguh";;OpenJLPT
+N4;;しばらく;;shibaraku;little while;"sebentar; beberapa lama";;OpenJLPT
+N4;;じゃま;;jama;"hindrance; intrusion";"gangguan; penghalang";;OpenJLPT
+N4;;ジャム;;jamu;jam;selai;;OpenJLPT
+N4;;ずいぶん;;zuibun;extremely;"cukup; sangat";;OpenJLPT
+N4;;スーツ;;suutsu;suit;setelan jas;;OpenJLPT
+N4;;スーツケース;;suutsukeesu;suitcase;koper;;OpenJLPT
+N4;;すく;;suku;to become empty;"menjadi kosong; lengang";;OpenJLPT
+N4;;スクリーン;;sukuriin;screen;layar;;OpenJLPT
+N4;;すっかり;;sukkari;completely;sepenuhnya;;OpenJLPT
+N4;;すっと;;sutto;"straight; all of a sudden";"langsung; tiba-tiba";;OpenJLPT
+N4;;ステーキ;;suteeki;steak;steak;;OpenJLPT
+N4;;ステレオ;;sutereo;stereo;stereo;;OpenJLPT
+N4;;すばらしい;;subarashii;wonderful;luar biasa;;OpenJLPT
+N4;;すり;;suri;pickpocket;pencopet;;OpenJLPT
+N4;;すると;;suruto;then;"lalu; kemudian";;OpenJLPT
+N4;;ぜひ;;zehi;without fail;"pasti; harus";;OpenJLPT
+N4;;ぜんぜん;;zenzen;not entirely (used in a negative sentence);sama sekali (dengan kalimat negatif);;OpenJLPT
+N4;;そう;;sou;really;begitu;;OpenJLPT
+N4;;ソフト;;sofuto;soft;"lembut; perangkat lunak";;OpenJLPT
+N4;;それで;;sorede;because of that;karena itu;;OpenJLPT
+N4;;それに;;soreni;moreover;lagi pula;;OpenJLPT
+N4;;それほど;;sorehodo;to that extent;sampai segitu;;OpenJLPT
+N4;;そろそろ;;sorosoro;"gradually; soon";"sudah waktunya; perlahan-lahan";;OpenJLPT
+N4;;そんな;;sonna;that sort of;seperti itu;;OpenJLPT
+N4;;そんなに;;sonnani;"so much; like that";sebegitu;;OpenJLPT
+N4;;たいてい;;taitei;usually;biasanya;;OpenJLPT
+N4;;タイプ;;taipu;"type; style";"tipe; jenis";;OpenJLPT
+N4;;だから;;dakara;"so; therefore";"jadi; oleh karena itu";;OpenJLPT
+N4;;たまに;;tamani;occasionally;kadang-kadang;;OpenJLPT
+N4;;だめ;;dame;no good;"tidak boleh; tidak bagus";;OpenJLPT
+N4;;チェックする;;chekkusuru;to check;memeriksa;;OpenJLPT
+N4;;ちっとも;;chittomo;not at all (used with a negative verb);sedikit pun tidak (kalimat negatif);;OpenJLPT
+N4;;ちゃん;;chan;suffix for familiar female person;akhiran akrab untuk anak atau perempuan;;OpenJLPT
+N4;;つき;;tsuki;moon;bulan;;OpenJLPT
+N4;;つもり;;tsumori;intention;"niat; rencana";;OpenJLPT
+N4;;テキスト;;tekisuto;"text; text book";"teks; buku pelajaran";;OpenJLPT
+N4;;できるだけ;;dekirudake;as much as possible;sebisa mungkin;;OpenJLPT
+N4;;テニス;;tenisu;tennis;tenis;;OpenJLPT
+N4;;とうとう;;toutou;"finally; after all";akhirnya;;OpenJLPT
+N4;;とこや;;tokoya;barber;tukang cukur;;OpenJLPT
+N4;;どんどん;;dondon;more and more;"semakin; terus-menerus";;OpenJLPT
+N4;;なさる;;nasaru;(respectful) to do;melakukan (hormat);;OpenJLPT
+N4;;なるべく;;narubeku;as much as possible;sebisa mungkin;;OpenJLPT
+N4;;なるほど;;naruhodo;now I understand;"oh begitu; memang benar";;OpenJLPT
+N4;;におい;;nioi;a smell;bau;;OpenJLPT
+N4;;ぬれる;;nureru;to get wet;basah;;OpenJLPT
+N4;;ねだん;;nedan;price;harga;;OpenJLPT
+N4;;ねっしん;;nesshin;enthusiasm;"antusias; tekun";;OpenJLPT
+N4;;のど;;nodo;throat;tenggorokan;;OpenJLPT
+N4;;パート;;paato;part time;kerja paruh waktu;;OpenJLPT
+N4;;はず;;hazu;it should be so;seharusnya;;OpenJLPT
+N4;;パソコン;;pasokon;personal computer;komputer pribadi;;OpenJLPT
+N4;;はっきり;;hakkiri;clearly;jelas;;OpenJLPT
+N4;;ハンドバッグ;;handobaggu;handbag;tas tangan;;OpenJLPT
+N4;;ピアノ;;piano;piano;piano;;OpenJLPT
+N4;;ひげ;;hige;beard;"janggut; kumis";;OpenJLPT
+N4;;びっくりする;;bikkurisuru;to be surprised;terkejut;;OpenJLPT
+N4;;ひどい;;hidoi;awful;"parah; kejam";;OpenJLPT
+N4;;ビル;;biru;building or bill;"gedung; tagihan";;OpenJLPT
+N4;;ファックス;;fakkusu;fax;faks;;OpenJLPT
+N4;;ぶどう;;budou;grapes;anggur;;OpenJLPT
+N4;;プレゼント;;purezento;present;hadiah;;OpenJLPT
+N4;;ベル;;beru;bell;bel;;OpenJLPT
+N4;;ほど;;hodo;extent;"sekitar; sejauh";;OpenJLPT
+N4;;ほとんど;;hotondo;mostly;hampir semua;;OpenJLPT
+N4;;ほめる;;homeru;to praise;memuji;;OpenJLPT
+N4;;まじめ;;majime;serious;"serius; rajin";;OpenJLPT
+N4;;まず;;mazu;first of all;pertama-tama;;OpenJLPT
+N4;;または;;mataha;"or; otherwise";atau;;OpenJLPT
+N4;;もうすぐ;;mousugu;soon;sebentar lagi;;OpenJLPT
+N4;;もし;;moshi;if;jika;;OpenJLPT
+N4;;もちろん;;mochiron;of course;tentu saja;;OpenJLPT
+N4;;もっとも;;mottomo;extremely;paling;;OpenJLPT
+N4;;もらう;;morau;to receive;menerima;;OpenJLPT
+N4;;やっと;;yatto;at last;akhirnya;;OpenJLPT
+N4;;やはり/やっぱり;;yahari/yappari;"as I thought; absolutely";"sudah kuduga; tetap";;OpenJLPT
+N4;;よろしい;;yoroshii;"(respectful) OK; all right";"baik; boleh (hormat)";;OpenJLPT
+N4;;レジ;;reji;register;kasir;;OpenJLPT
+N4;;レポート/リポート;;repooto/ripooto;report;laporan;;OpenJLPT
+N4;;ワープロ;;waapuro;word processor;pengolah kata;;OpenJLPT
+N4;;安心;あんしん;anshin;relief;"lega; tenang";;OpenJLPT
+N4;;安全;あんぜん;anzen;safety;"keselamatan; aman";;OpenJLPT
+N4;;案内;あんないする;annaisuru;to guide;memandu;;OpenJLPT
+N4;;以下;いか;ika;less than;"di bawah; ke bawah";;OpenJLPT
+N4;;以外;いがい;igai;with the exception of;"selain; kecuali";;OpenJLPT
+N4;;以上;いじょう;ijou;"more than; this is all";"lebih dari; sekian";;OpenJLPT
+N4;;以内;いない;inai;within;"dalam batas; kurang dari";;OpenJLPT
+N4;;意見;いけん;iken;opinion;pendapat;;OpenJLPT
+N4;;為;ため;tame;in order to;"demi; untuk";;OpenJLPT
+N4;;移る;うつる;utsuru;to move house or transfer;pindah;;OpenJLPT
+N4;;医学;いがく;igaku;medical science;ilmu kedokteran;;OpenJLPT
+N4;;育てる;そだてる;sodateru;"to rear; to bring up";"membesarkan; mendidik";;OpenJLPT
+N4;;一生懸命;いっしょうけんめい;isshoukenmei;with utmost effort;dengan sungguh-sungguh;;OpenJLPT
+N4;;一度;いちど;ichido;once;sekali;;OpenJLPT
+N4;;引き出し;ひきだし;hikidashi;"drawer; drawing out";laci;;OpenJLPT
+N4;;引き出す;ひきだす;hikidasu;to withdraw;"menarik keluar; mengambil (uang)";;OpenJLPT
+N4;;引っ越す;ひっこす;hikkosu;to move house;pindah rumah;;OpenJLPT
+N4;;運ぶ;はこぶ;hakobu;to transport;mengangkut;;OpenJLPT
+N4;;運転;うんてんする;untensuru;to drive;mengemudi;;OpenJLPT
+N4;;運転手;うんてんしゅ;untenshu;driver;sopir;;OpenJLPT
+N4;;運動;うんどうする;undousuru;to exercise;berolahraga;;OpenJLPT
+N4;;雲;くも;kumo;cloud;awan;;OpenJLPT
+N4;;泳ぎ方;およぎかた;oyogikata;way of swimming;cara berenang;;OpenJLPT
+N4;;遠く;とおく;tooku;distant;jauh;;OpenJLPT
+N4;;遠慮;えんりょする;enryosuru;"to be reserved; to be restrained";"sungkan; menahan diri";;OpenJLPT
+N4;;汚れる;よごれる;yogoreru;to get dirty;menjadi kotor;;OpenJLPT
+N4;;押し入れ;おしいれ;oshiire;closet;lemari dinding;;OpenJLPT
+N4;;億;おく;oku;one hundred million;seratus juta;;OpenJLPT
+N4;;屋上;おくじょう;okujou;rooftop;atap gedung;;OpenJLPT
+N4;;音;おと;oto;"sound; note";"bunyi; suara";;OpenJLPT
+N4;;下げる;さげる;sageru;"to hang; to lower; to move back";"menurunkan; menggantung; memundurkan";;OpenJLPT
+N4;;下りる;おりる;oriru;to get off;turun;;OpenJLPT
+N4;;下る;さがる;sagaru;"to get down; to descend";"turun; menurun";;OpenJLPT
+N4;;下宿;げしゅく;geshuku;lodging;"pondokan; indekos";;OpenJLPT
+N4;;下着;したぎ;shitagi;underwear;pakaian dalam;;OpenJLPT
+N4;;家内;かない;kanai;housewife;istri (milik sendiri);;OpenJLPT
+N4;;科学;かがく;kagaku;science;ilmu pengetahuan;;OpenJLPT
+N4;;火;ひ;hi;fire;api;;OpenJLPT
+N4;;火事;かじ;kaji;fire;kebakaran;;OpenJLPT
+N4;;花見;はなみ;hanami;cherry-blossom viewing;melihat bunga sakura;;OpenJLPT
+N4;;課長;かちょう;kachou;section manager;kepala bagian;;OpenJLPT
+N4;;過ぎる;すぎる;sugiru;to exceed;"melewati; berlebihan";;OpenJLPT
+N4;;会議;かいぎ;kaigi;meeting;rapat;;OpenJLPT
+N4;;会議室;かいぎしつ;kaigishitsu;meeting room;ruang rapat;;OpenJLPT
+N4;;会場;かいじょう;kaijou;assembly hall or meeting place;tempat acara;;OpenJLPT
+N4;;会話;かいわ;kaiwa;conversation;percakapan;;OpenJLPT
+N4;;回る;まわる;mawaru;to go around;"berputar; berkeliling";;OpenJLPT
+N4;;壊す;こわす;kowasu;to break;"merusak; memecahkan";;OpenJLPT
+N4;;壊れる;こわれる;kowareru;to be broken;rusak;;OpenJLPT
+N4;;海岸;かいがん;kaigan;coast;pantai;;OpenJLPT
+N4;;皆;みな;mina;everybody;semuanya;;OpenJLPT
+N4;;開く;ひらく;hiraku;to open an event;"mengadakan (acara); membuka";;OpenJLPT
+N4;;確か;たしか;tashika;definite;"pasti; kalau tidak salah";;OpenJLPT
+N4;;楽しみ;たのしみ;tanoshimi;joy;"kesenangan; hal yang dinantikan";;OpenJLPT
+N4;;楽む;たのしむ;tanoshimu;to enjoy oneself;bersenang-senang;;OpenJLPT
+N4;;掛ける;かける;kakeru;to hang something;menggantung;;OpenJLPT
+N4;;割れる;われる;wareru;to break;pecah;;OpenJLPT
+N4;;割合;わりあい;wariai;"rate; ratio; percentage";"perbandingan; persentase";;OpenJLPT
+N4;;滑る;すべる;suberu;"to slide; to slip";"tergelincir; meluncur";;OpenJLPT
+N4;;噛む;かむ;kamu;"to bite; to chew";"menggigit; mengunyah";;OpenJLPT
+N4;;乾く;かわく;kawaku;to get dry;kering;;OpenJLPT
+N4;;慣れる;なれる;nareru;to grow accustomed to;terbiasa;;OpenJLPT
+N4;;看護婦;かんごふ;kangofu;female nurse;perawat wanita;;OpenJLPT
+N4;;簡単;かんたん;kantan;simple;"mudah; sederhana";;OpenJLPT
+N4;;間;あいだ;aida;a space;"antara; jarak";;OpenJLPT
+N4;;間に合う;まにあう;maniau;to be in time for;"sempat; tepat waktu";;OpenJLPT
+N4;;間違える;まちがえる;machigaeru;to make a mistake;"salah; keliru";;OpenJLPT
+N4;;関係;かんけい;kankei;relationship;hubungan;;OpenJLPT
+N4;;危険;きけん;kiken;danger;bahaya;;OpenJLPT
+N4;;喜ぶ;よろこぶ;yorokobu;to be delighted;bergembira;;OpenJLPT
+N4;;寄る;よる;yoru;to visit;mampir;;OpenJLPT
+N4;;機会;きかい;kikai;opportunity;kesempatan;;OpenJLPT
+N4;;帰り;かえり;kaeri;return;perjalanan pulang;;OpenJLPT
+N4;;気;き;ki;"spirit; mood";"perasaan; semangat";;OpenJLPT
+N4;;気持ち;きもち;kimochi;"feeling; mood";perasaan;;OpenJLPT
+N4;;気分;きぶん;kibun;mood;suasana hati;;OpenJLPT
+N4;;汽車;きしゃ;kisha;steam train;kereta uap;;OpenJLPT
+N4;;祈る;いのる;inoru;to pray;berdoa;;OpenJLPT
+N4;;季節;きせつ;kisetsu;season;musim;;OpenJLPT
+N4;;規則;きそく;kisoku;regulations;peraturan;;OpenJLPT
+N4;;起す;おこす;okosu;to wake;membangunkan;;OpenJLPT
+N4;;技術;ぎじゅつ;gijutsu;"art; technology; skill";"teknologi; keterampilan";;OpenJLPT
+N4;;客;きゃく;kyaku;"guest; customer";"tamu; pelanggan";;OpenJLPT
+N4;;久しぶり;ひさしぶり;hisashiburi;after a long time;lama tidak bertemu;;OpenJLPT
+N4;;急;きゅう;kyuu;"urgent; steep";"mendadak; curam";;OpenJLPT
+N4;;急ぐ;いそぐ;isogu;to hurry;bergegas;;OpenJLPT
+N4;;急行;きゅうこう;kyuukou;"speedy; express";kereta ekspres;;OpenJLPT
+N4;;泣く;なく;naku;to weep;menangis;;OpenJLPT
+N4;;競争;きょうそう;kyousou;competition;persaingan;;OpenJLPT
+N4;;教育;きょういく;kyouiku;education;pendidikan;;OpenJLPT
+N4;;教会;きょうかい;kyoukai;church;gereja;;OpenJLPT
+N4;;興味;きょうみ;kyoumi;an interest;minat;;OpenJLPT
+N4;;鏡;かがみ;kagami;mirror;cermin;;OpenJLPT
+N4;;驚く;おどろく;odoroku;to be surprised;terkejut;;OpenJLPT
+N4;;近所;きんじょ;kinjo;neighbourhood;"lingkungan sekitar; tetangga";;OpenJLPT
+N4;;苦い;にがい;nigai;bitter;pahit;;OpenJLPT
+N4;;具合;ぐあい;guai;"condition; health";"keadaan; kondisi";;OpenJLPT
+N4;;空く;あく;aku;"to open; to become empty";"menjadi kosong; lengang";;OpenJLPT
+N4;;空気;くうき;kuuki;"air; atmosphere";"udara; suasana";;OpenJLPT
+N4;;空港;くうこう;kuukou;airport;bandara;;OpenJLPT
+N4;;隅;すみ;sumi;"corner; nook";"sudut; pojok";;OpenJLPT
+N4;;君;きみ;kimi;(informal) You (used by men towards women);"kamu (akrab; dipakai pria)";;OpenJLPT
+N4;;形;かたち;katachi;shape;bentuk;;OpenJLPT
+N4;;景色;けしき;keshiki;"scene; landscape";pemandangan;;OpenJLPT
+N4;;経験;けいけんする;keikensuru;to experience;mengalami;;OpenJLPT
+N4;;経済;けいざい;keizai;"finance; economy";ekonomi;;OpenJLPT
+N4;;計画;けいかくする;keikakusuru;to plan;merencanakan;;OpenJLPT
+N4;;警察;けいさつ;keisatsu;police;polisi;;OpenJLPT
+N4;;迎える;むかえる;mukaeru;to go out to meet;"menyambut; menjemput";;OpenJLPT
+N4;;決して;けっして;kesshite;never;"tidak pernah; sama sekali tidak";;OpenJLPT
+N4;;決める;きめる;kimeru;to decide;memutuskan;;OpenJLPT
+N4;;決る;きまる;kimaru;to be decided;diputuskan;;OpenJLPT
+N4;;血;ち;chi;blood;darah;;OpenJLPT
+N4;;堅/硬/固い;かたい;katai;hard;"keras; kaku";;OpenJLPT
+N4;;建てる;たてる;tateru;to build;membangun;;OpenJLPT
+N4;;研究;けんきゅう;kenkyuu;research;penelitian;;OpenJLPT
+N4;;研究室;けんきゅうしつ;kenkyuushitsu;"study room; laboratory";"ruang penelitian; laboratorium";;OpenJLPT
+N4;;絹;きぬ;kinu;silk;sutra;;OpenJLPT
+N4;;見える;みえる;mieru;to be in sight;terlihat;;OpenJLPT
+N4;;見つかる;みつかる;mitsukaru;to be discovered;ditemukan;;OpenJLPT
+N4;;見つける;みつける;mitsukeru;to discover;menemukan;;OpenJLPT
+N4;;見物;けんぶつ;kenbutsu;sightseeing;"melihat-lihat; wisata";;OpenJLPT
+N4;;原因;げんいん;gen'in;"cause; source";penyebab;;OpenJLPT
+N4;;厳しい;きびしい;kibishii;strict;"ketat; keras";;OpenJLPT
+N4;;故障;こしょうする;koshousuru;to break-down;rusak (mesin);;OpenJLPT
+N4;;湖;みずうみ;mizuumi;lake;danau;;OpenJLPT
+N4;;御主人;ごしゅじん;goshujin;(honorable) your husband;suami (orang lain, hormat);;OpenJLPT
+N4;;交通;こうつう;koutsuu;"traffic; transportation";"lalu lintas; transportasi";;OpenJLPT
+N4;;光;ひかり;hikari;light;cahaya;;OpenJLPT
+N4;;光る;ひかる;hikaru;"to shine; to glitter";bersinar;;OpenJLPT
+N4;;公務員;こうむいん;koumuin;government worker;pegawai negeri;;OpenJLPT
+N4;;向かう;むかう;mukau;to face;"menuju; menghadap";;OpenJLPT
+N4;;工業;こうぎょう;kougyou;the manufacturing industry;industri manufaktur;;OpenJLPT
+N4;;工場;こうじょう;koujou;factory;pabrik;;OpenJLPT
+N4;;校長;こうちょう;kouchou;headmaster;kepala sekolah;;OpenJLPT
+N4;;港;みなと;minato;harbour;pelabuhan;;OpenJLPT
+N4;;考える;かんがえる;kangaeru;to consider;"berpikir; mempertimbangkan";;OpenJLPT
+N4;;行う;おこなう;okonau;to do;melaksanakan;;OpenJLPT
+N4;;講義;こうぎ;kougi;lecture;kuliah;;OpenJLPT
+N4;;講堂;こうどう;koudou;auditorium;aula;;OpenJLPT
+N4;;郊外;こうがい;kougai;outskirts;pinggiran kota;;OpenJLPT
+N4;;降り出す;ふりだす;furidasu;to start to rain;mulai turun (hujan);;OpenJLPT
+N4;;高校;こうこう;koukou;high school;SMA;;OpenJLPT
+N4;;高校生;こうこうせい;koukousei;high school student;siswa SMA;;OpenJLPT
+N4;;高等学校;こうとうがっこう;koutougakkou;high school;sekolah menengah atas;;OpenJLPT
+N4;;合う;あう;au;to match;"cocok; pas";;OpenJLPT
+N4;;国際;こくさい;kokusai;international;internasional;;OpenJLPT
+N4;;込む;こむ;komu;to be crowded;"padat; ramai";;OpenJLPT
+N4;;今度;こんど;kondo;"now; next time";"kali ini; lain kali";;OpenJLPT
+N4;;今夜;こんや;kon'ya;tonight;malam ini;;OpenJLPT
+N4;;差し上げる;さしあげる;sashiageru;(polite) to give;memberi (merendah);;OpenJLPT
+N4;;砂;すな;suna;sand;pasir;;OpenJLPT
+N4;;最近;さいきん;saikin;"latest; nowadays";akhir-akhir ini;;OpenJLPT
+N4;;最後;さいご;saigo;"last; end";"terakhir; akhir";;OpenJLPT
+N4;;最初;さいしょ;saisho;"beginning; first";"awal; pertama";;OpenJLPT
+N4;;妻;つま;tsuma;(humble) wife;istri (milik sendiri);;OpenJLPT
+N4;;済む;すむ;sumu;to finish;selesai;;OpenJLPT
+N4;;細かい;こまかい;komakai;"small; fine";"kecil; halus; terperinci";;OpenJLPT
+N4;;坂;さか;saka;"slope; hill";"tanjakan; lereng";;OpenJLPT
+N4;;参る;まいる;mairu;"(humble) to go; to come";"pergi; datang (rendah hati)";;OpenJLPT
+N4;;産業;さんぎょう;sangyou;industry;industri;;OpenJLPT
+N4;;残る;のこる;nokoru;to remain;tersisa;;OpenJLPT
+N4;;残念;ざんねん;zannen;disappointment;"sayang; kecewa";;OpenJLPT
+N4;;仕方;しかた;shikata;method;cara;;OpenJLPT
+N4;;始める;はじめる;hajimeru;to begin;memulai;;OpenJLPT
+N4;;子;こ;ko;child;anak;;OpenJLPT
+N4;;市;し;shi;city;kota (administratif);;OpenJLPT
+N4;;市民;しみん;shimin;citizen;warga kota;;OpenJLPT
+N4;;思い出す;おもいだす;omoidasu;to remember;teringat;;OpenJLPT
+N4;;思う;おもう;omou;"to think; to feel";"berpikir; merasa";;OpenJLPT
+N4;;指;ゆび;yubi;finger;jari;;OpenJLPT
+N4;;指輪;ゆびわ;yubiwa;finger ring;cincin;;OpenJLPT
+N4;;支度;したくする;shitakusuru;to prepare;bersiap-siap;;OpenJLPT
+N4;;枝;えだ;eda;"branch; twig";"cabang; ranting";;OpenJLPT
+N4;;止む;やむ;yamu;to stop;berhenti (hujan dan sebagainya);;OpenJLPT
+N4;;止める;とめる;tomeru;to stop something;menghentikan;;OpenJLPT
+N4;;糸;いと;ito;thread;benang;;OpenJLPT
+N4;;試験;しけん;shiken;examination;ujian;;OpenJLPT
+N4;;試合;しあい;shiai;"match; game";pertandingan;;OpenJLPT
+N4;;歯医者;はいしゃ;haisha;dentist;dokter gigi;;OpenJLPT
+N4;;事故;じこ;jiko;accident;kecelakaan;;OpenJLPT
+N4;;事務所;じむしょ;jimusho;office;kantor;;OpenJLPT
+N4;;似る;にる;niru;to be similar;mirip;;OpenJLPT
+N4;;字;じ;ji;character;"huruf; aksara";;OpenJLPT
+N4;;寺;てら;tera;temple;kuil (Buddha);;OpenJLPT
+N4;;時代;じだい;jidai;era;zaman;;OpenJLPT
+N4;;治る;なおる;naoru;"to be cured; to heal";sembuh;;OpenJLPT
+N4;;自由;じゆう;jiyuu;freedom;kebebasan;;OpenJLPT
+N4;;辞典;じてん;jiten;dictionary;kamus;;OpenJLPT
+N4;;失敗;しっぱい;shippai;"failure; mistake";"kegagalan; kesalahan";;OpenJLPT
+N4;;写す;うつす;utsusu;to copy or photograph;"menyalin; memotret";;OpenJLPT
+N4;;捨てる;すてる;suteru;to throw away;membuang;;OpenJLPT
+N4;;社会;しゃかい;shakai;"society; public";masyarakat;;OpenJLPT
+N4;;社長;しゃちょう;shachou;company president;direktur utama;;OpenJLPT
+N4;;謝る;あやまる;ayamaru;to apologize;meminta maaf;;OpenJLPT
+N4;;寂しい;さびしい;sabishii;lonely;kesepian;;OpenJLPT
+N4;;取り替える;とりかえる;torikaeru;to exchange;"menukar; mengganti";;OpenJLPT
+N4;;手袋;てぶくろ;tebukuro;glove;sarung tangan;;OpenJLPT
+N4;;手伝う;てつだう;tetsudau;to assist;membantu;;OpenJLPT
+N4;;趣味;しゅみ;shumi;hobby;hobi;;OpenJLPT
+N4;;首;くび;kubi;neck;leher;;OpenJLPT
+N4;;受ける;うける;ukeru;to take a lesson or test;"mengikuti (ujian, pelajaran); menerima";;OpenJLPT
+N4;;受付;うけつけ;uketsuke;receipt;"resepsionis; meja penerimaan";;OpenJLPT
+N4;;周り;まわり;mawari;surroundings;sekeliling;;OpenJLPT
+N4;;拾う;ひろう;hirou;"to pick up; to gather";memungut;;OpenJLPT
+N4;;終わり;おわり;owari;the end;akhir;;OpenJLPT
+N4;;習慣;しゅうかん;shuukan;"custom; manners";kebiasaan;;OpenJLPT
+N4;;舟;ふね;fune;ship;perahu;;OpenJLPT
+N4;;集める;あつめる;atsumeru;to collect something;mengumpulkan;;OpenJLPT
+N4;;集る;あつまる;atsumaru;to gather;berkumpul;;OpenJLPT
+N4;;住所;じゅうしょ;juusho;"an address; a residence";alamat;;OpenJLPT
+N4;;十分;じゅうぶん;juubun;enough;cukup;;OpenJLPT
+N4;;柔らかい;やわらかい;yawarakai;soft;"lembut; empuk";;OpenJLPT
+N4;;柔道;じゅうどう;juudou;judo;judo;;OpenJLPT
+N4;;出席;しゅっせきする;shussekisuru;to attend;hadir;;OpenJLPT
+N4;;出発;しゅっぱつする;shuppatsusuru;to depart;berangkat;;OpenJLPT
+N4;;準備;じゅんびする;junbisuru;to prepare;mempersiapkan;;OpenJLPT
+N4;;女性;じょせい;josei;woman;"perempuan; wanita";;OpenJLPT
+N4;;勝つ;かつ;katsu;to win;menang;;OpenJLPT
+N4;;召し上がる;めしあがる;meshiagaru;(polite) to eat;makan (hormat);;OpenJLPT
+N4;;将来;しょうらい;shourai;"future; prospects";masa depan;;OpenJLPT
+N4;;小学校;しょうがっこう;shougakkou;elementary school;sekolah dasar;;OpenJLPT
+N4;;小説;しょうせつ;shousetsu;novel;novel;;OpenJLPT
+N4;;小鳥;ことり;kotori;small bird;burung kecil;;OpenJLPT
+N4;;承知;しょうちする;shouchisuru;to consent;"setuju; memahami";;OpenJLPT
+N4;;招待;しょうたいする;shoutaisuru;to invite;mengundang;;OpenJLPT
+N4;;消しゴム;けしゴム;keshigomu;eraser;penghapus;;OpenJLPT
+N4;;焼く;やく;yaku;"to bake; to grill";"memanggang; membakar";;OpenJLPT
+N4;;焼ける;やける;yakeru;"to burn; to be roasted";"terbakar; terpanggang";;OpenJLPT
+N4;;笑う;わらう;warau;"to laugh; to smile";"tertawa; tersenyum";;OpenJLPT
+N4;;紹介;しょうかい;shoukai;introduction;perkenalan;;OpenJLPT
+N4;;上る;あがる;agaru;to rise;naik;;OpenJLPT
+N4;;乗り換える;のりかえる;norikaeru;to change between buses or trains;berpindah (bus atau kereta);;OpenJLPT
+N4;;乗り物;のりもの;norimono;vehicle;kendaraan;;OpenJLPT
+N4;;場合;ばあい;baai;situation;"keadaan; kasus";;OpenJLPT
+N4;;場所;ばしょ;basho;location;tempat;;OpenJLPT
+N4;;畳;たたみ;tatami;Japanese straw mat;tatami;;OpenJLPT
+N4;;飾る;かざる;kazaru;to decorate;menghias;;OpenJLPT
+N4;;植える;うえる;ueru;"to plant; to grow";menanam;;OpenJLPT
+N4;;触る;さわる;sawaru;to touch;menyentuh;;OpenJLPT
+N4;;食事;しょくじする;shokujisuru;to have a meal;makan;;OpenJLPT
+N4;;食料品;しょくりょうひん;shokuryouhin;groceries;bahan makanan;;OpenJLPT
+N4;;寝坊;ねぼう;nebou;sleeping in late;bangun kesiangan;;OpenJLPT
+N4;;心;こころ;kokoro;"core; heart";"hati; inti";;OpenJLPT
+N4;;心配;しんぱいする;shinpaisuru;to worry;khawatir;;OpenJLPT
+N4;;新聞社;しんぶんしゃ;shinbunsha;newspaper company;perusahaan surat kabar;;OpenJLPT
+N4;;森;もり;mori;forest;hutan;;OpenJLPT
+N4;;深い;ふかい;fukai;deep;dalam;;OpenJLPT
+N4;;申し上げる;もうしあげる;moushiageru;"(humble) to say; to tell";berkata (merendah);;OpenJLPT
+N4;;申す;もうす;mousu;"(humble) to be called; to say";"bernama; berkata (merendah)";;OpenJLPT
+N4;;真中;まんなか;mannaka;middle;tengah-tengah;;OpenJLPT
+N4;;神社;じんじゃ;jinja;Shinto shrine;kuil Shinto;;OpenJLPT
+N4;;親;おや;oya;parents;orang tua;;OpenJLPT
+N4;;親切;しんせつ;shinsetsu;kindness;"baik hati; ramah";;OpenJLPT
+N4;;進む;すすむ;susumu;to make progress;maju;;OpenJLPT
+N4;;人形;にんぎょう;ningyou;"doll; figure";boneka;;OpenJLPT
+N4;;人口;じんこう;jinkou;population;jumlah penduduk;;OpenJLPT
+N4;;尋ねる;たずねる;tazuneru;to ask;bertanya;;OpenJLPT
+N4;;水泳;すいえい;suiei;swimming;renang;;OpenJLPT
+N4;;水道;すいどう;suidou;water supply;"saluran air; air ledeng";;OpenJLPT
+N4;;数学;すうがく;suugaku;"mathematics; arithmetic";matematika;;OpenJLPT
+N4;;世界;せかい;sekai;the world;dunia;;OpenJLPT
+N4;;世話;せわする;sewasuru;to look after;"merawat; mengurus";;OpenJLPT
+N4;;凄い;すごい;sugoi;terrific;"hebat; dahsyat";;OpenJLPT
+N4;;政治;せいじ;seiji;"politics; government";politik;;OpenJLPT
+N4;;星;ほし;hoshi;star;bintang;;OpenJLPT
+N4;;正しい;ただしい;tadashii;correct;benar;;OpenJLPT
+N4;;生きる;いきる;ikiru;to live;hidup;;OpenJLPT
+N4;;生活;せいかつする;seikatsusuru;to live;"hidup; kehidupan";;OpenJLPT
+N4;;生産;せいさんする;seisansuru;to produce;memproduksi;;OpenJLPT
+N4;;盛ん;さかん;sakan;"popularity; prosperous";"populer; makmur";;OpenJLPT
+N4;;西洋;せいよう;seiyou;western countries;negara-negara Barat;;OpenJLPT
+N4;;席;せき;seki;seat;tempat duduk;;OpenJLPT
+N4;;昔;むかし;mukashi;"olden days; former";zaman dulu;;OpenJLPT
+N4;;石;いし;ishi;stone;batu;;OpenJLPT
+N4;;赤ん坊;あかんぼう;akanbou;baby;bayi;;OpenJLPT
+N4;;折る;おる;oru;to break or to fold;"mematahkan; melipat";;OpenJLPT
+N4;;折れる;おれる;oreru;to break or be folded;"patah; terlipat";;OpenJLPT
+N4;;説明;せつめい;setsumei;explanation;penjelasan;;OpenJLPT
+N4;;先輩;せんぱい;senpai;senior;senior;;OpenJLPT
+N4;;戦争;せんそう;sensou;war;perang;;OpenJLPT
+N4;;浅い;あさい;asai;"shallow; superficial";dangkal;;OpenJLPT
+N4;;線;せん;sen;line;garis;;OpenJLPT
+N4;;選ぶ;えらぶ;erabu;to choose;memilih;;OpenJLPT
+N4;;祖父;そふ;sofu;grandfather;kakek;;OpenJLPT
+N4;;祖母;そぼ;sobo;grandmother;nenek;;OpenJLPT
+N4;;痩せる;やせる;yaseru;to become thin;menjadi kurus;;OpenJLPT
+N4;;相談;そうだんする;soudansuru;to discuss;berunding;;OpenJLPT
+N4;;草;くさ;kusa;grass;rumput;;OpenJLPT
+N4;;送る;おくる;okuru;to send;mengirim;;OpenJLPT
+N4;;騒ぐ;さわぐ;sawagu;"to make noise; to be excited";"ribut; heboh";;OpenJLPT
+N4;;増える;ふえる;fueru;to increase;bertambah;;OpenJLPT
+N4;;贈り物;おくりもの;okurimono;gift;hadiah;;OpenJLPT
+N4;;息子;むすこ;musuko;(humble) son;putra (milik sendiri);;OpenJLPT
+N4;;足す;たす;tasu;to add a number;menambah;;OpenJLPT
+N4;;足りる;たりる;tariru;to be enough;cukup;;OpenJLPT
+N4;;続く;つづく;tsuzuku;to be continued;berlanjut;;OpenJLPT
+N4;;続ける;つづける;tsuzukeru;to continue;melanjutkan;;OpenJLPT
+N4;;卒業;そつぎょう;sotsugyou;graduation;kelulusan;;OpenJLPT
+N4;;太る;ふとる;futoru;to become fat;menjadi gemuk;;OpenJLPT
+N4;;打つ;うつ;utsu;to hit;memukul;;OpenJLPT
+N4;;退院;たいいんする;taiinsuru;to leave hospital;keluar dari rumah sakit;;OpenJLPT
+N4;;代わり;かわり;kawari;"substitute; alternate";pengganti;;OpenJLPT
+N4;;台風;たいふう;taifuu;typhoon;topan;;OpenJLPT
+N4;;大学生;だいがくせい;daigakusei;university student;mahasiswa;;OpenJLPT
+N4;;大事;だいじ;daiji;"important; valuable; serious matter";"penting; berharga";;OpenJLPT
+N4;;大体;だいたい;daitai;generally;pada umumnya;;OpenJLPT
+N4;;大分;だいぶ;daibu;greatly;cukup banyak;;OpenJLPT
+N4;;棚;たな;tana;shelves;rak;;OpenJLPT
+N4;;探す;さがす;sagasu;to look for;mencari;;OpenJLPT
+N4;;暖房;だんぼう;danbou;heating;pemanas ruangan;;OpenJLPT
+N4;;男性;だんせい;dansei;male;"laki-laki; pria";;OpenJLPT
+N4;;知らせる;しらせる;shiraseru;to notify;memberi tahu;;OpenJLPT
+N4;;地震;じしん;jishin;earthquake;gempa bumi;;OpenJLPT
+N4;;地理;ちり;chiri;geography;geografi;;OpenJLPT
+N4;;恥ずかしい;はずかしい;hazukashii;embarrassed;malu;;OpenJLPT
+N4;;致す;いたす;itasu;(humble) to do;melakukan (merendah);;OpenJLPT
+N4;;遅れる;おくれる;okureru;to be late;terlambat;;OpenJLPT
+N4;;着物;きもの;kimono;kimono;kimono;;OpenJLPT
+N4;;中々;なかなか;nakanaka;considerably;"cukup; sangat";;OpenJLPT
+N4;;中学校;ちゅうがっこう;chuugakkou;"junior high school; middle school";SMP;;OpenJLPT
+N4;;昼間;ひるま;hiruma;"daytime; during the day";siang hari;;OpenJLPT
+N4;;昼休み;ひるやすみ;hiruyasumi;noon break;istirahat siang;;OpenJLPT
+N4;;注意;ちゅうい;chuui;caution;"perhatian; hati-hati";;OpenJLPT
+N4;;注射;ちゅうしゃ;chuusha;injection;suntikan;;OpenJLPT
+N4;;虫;むし;mushi;insect;serangga;;OpenJLPT
+N4;;駐車場;ちゅうしゃじょう;chuushajou;parking lot;tempat parkir;;OpenJLPT
+N4;;丁寧;ていねい;teinei;polite;"sopan; teliti";;OpenJLPT
+N4;;調べる;しらべる;shiraberu;to investigate;"memeriksa; menyelidiki";;OpenJLPT
+N4;;直す;なおす;naosu;"to fix; to repair";memperbaiki;;OpenJLPT
+N4;;直る;なおる;naoru;"to be fixed; to be repaired";"diperbaiki; pulih";;OpenJLPT
+N4;;珍しい;めずらしい;mezurashii;rare;"langka; jarang";;OpenJLPT
+N4;;通う;かよう;kayou;to commute;bolak-balik (ke sekolah atau kantor);;OpenJLPT
+N4;;通る;とおる;tooru;to go through;melewati;;OpenJLPT
+N4;;漬ける;つける;tsukeru;"to soak; to pickle";"merendam; mengawetkan (acar)";;OpenJLPT
+N4;;釣る;つる;tsuru;to fish;memancing;;OpenJLPT
+N4;;泥棒;どろぼう;dorobou;thief;pencuri;;OpenJLPT
+N4;;適当;てきとう;tekitou;suitability;"cocok; asal-asalan";;OpenJLPT
+N4;;天気予報;てんきよほう;tenkiyohou;weather forecast;ramalan cuaca;;OpenJLPT
+N4;;展覧会;てんらんかい;tenrankai;exhibition;pameran;;OpenJLPT
+N4;;店員;てんいん;ten'in;shop assistant;pegawai toko;;OpenJLPT
+N4;;点;てん;ten;"point; dot";"titik; nilai";;OpenJLPT
+N4;;伝える;つたえる;tsutaeru;to report;menyampaikan;;OpenJLPT
+N4;;田舎;いなか;inaka;countryside;"desa; kampung";;OpenJLPT
+N4;;電灯;でんとう;dentou;electric light;lampu listrik;;OpenJLPT
+N4;;電報;でんぽう;denpou;telegram;telegram;;OpenJLPT
+N4;;塗る;ぬる;nuru;"to paint; to plaster";"mengecat; mengoles";;OpenJLPT
+N4;;途中;とちゅう;tochuu;on the way;di tengah jalan;;OpenJLPT
+N4;;都;と;to;metropolitan;metropolitan (Tokyo);;OpenJLPT
+N4;;都合;つごう;tsugou;"circumstances; convenience";"keadaan; kecocokan waktu";;OpenJLPT
+N4;;怒る;おこる;okoru;"to get angry; to be angry";marah;;OpenJLPT
+N4;;倒れる;たおれる;taoreru;to break down;"roboh; jatuh";;OpenJLPT
+N4;;島;しま;shima;island;pulau;;OpenJLPT
+N4;;投げる;なげる;nageru;to throw or cast away;melempar;;OpenJLPT
+N4;;盗む;ぬすむ;nusumu;to steal;mencuri;;OpenJLPT
+N4;;湯;ゆ;yu;hot water;air panas;;OpenJLPT
+N4;;答;こたえ;kotae;response;jawaban;;OpenJLPT
+N4;;踏む;ふむ;fumu;to step on;menginjak;;OpenJLPT
+N4;;逃げる;にげる;nigeru;to escape;melarikan diri;;OpenJLPT
+N4;;動く;うごく;ugoku;to move;bergerak;;OpenJLPT
+N4;;動物園;どうぶつえん;doubutsuen;zoo;kebun binatang;;OpenJLPT
+N4;;道具;どうぐ;dougu;"tool; means";"alat; perkakas";;OpenJLPT
+N4;;特に;とくに;tokuni;"particularly; especially";terutama;;OpenJLPT
+N4;;特急;とっきゅう;tokkyuu;limited express train (faster than an express train);kereta ekspres terbatas;;OpenJLPT
+N4;;特別;とくべつ;tokubetsu;special;"khusus; istimewa";;OpenJLPT
+N4;;届ける;とどける;todokeru;to reach;mengantarkan;;OpenJLPT
+N4;;二階建て;にかいだて;nikaidate;two storied;dua lantai;;OpenJLPT
+N4;;日;ひ;hi;"day; sun";"hari; matahari";;OpenJLPT
+N4;;日記;にっき;nikki;journal;buku harian;;OpenJLPT
+N4;;入院;にゅういんする;nyuuinsuru;to hospitalise;dirawat di rumah sakit;;OpenJLPT
+N4;;入学;にゅうがくする;nyuugakusuru;to enter school or university;masuk sekolah atau universitas;;OpenJLPT
+N4;;熱;ねつ;netsu;fever;demam;;OpenJLPT
+N4;;拝見;はいけんする;haikensuru;(humble) to look at;melihat (merendah);;OpenJLPT
+N4;;背中;せなか;senaka;back of the body;punggung;;OpenJLPT
+N4;;倍;ばい;bai;double;dua kali lipat;;OpenJLPT
+N4;;売り場;うりば;uriba;place where things are sold;"tempat penjualan; konter";;OpenJLPT
+N4;;泊まる;とまる;tomaru;to lodge at;menginap;;OpenJLPT
+N4;;発音;はつおん;hatsuon;pronunciation;pengucapan;;OpenJLPT
+N4;;髪;かみ;kami;hair;rambut;;OpenJLPT
+N4;;反対;はんたい;hantai;opposition;"penentangan; kebalikan";;OpenJLPT
+N4;;番組;ばんぐみ;bangumi;television or radio program;acara (TV atau radio);;OpenJLPT
+N4;;彼;かれ;kare;"he; boyfriend";"dia (laki-laki); pacar";;OpenJLPT
+N4;;彼ら;かれら;karera;they;mereka;;OpenJLPT
+N4;;彼女;かのじょ;kanojo;"she; girlfriend";"dia (perempuan); pacar";;OpenJLPT
+N4;;悲しい;かなしい;kanashii;sad;sedih;;OpenJLPT
+N4;;比べる;くらべる;kuraberu;to compare;membandingkan;;OpenJLPT
+N4;;非常に;ひじょうに;hijouni;extremely;sangat;;OpenJLPT
+N4;;飛行場;ひこうじょう;hikoujou;airport;lapangan terbang;;OpenJLPT
+N4;;美しい;うつくしい;utsukushii;beautiful;indah;;OpenJLPT
+N4;;美術館;びじゅつかん;bijutsukan;art gallery;museum seni;;OpenJLPT
+N4;;必ず;かならず;kanarazu;"certainly; necessarily";"pasti; harus";;OpenJLPT
+N4;;必要;ひつよう;hitsuyou;necessary;perlu;;OpenJLPT
+N4;;表;おもて;omote;the front;"depan; permukaan";;OpenJLPT
+N4;;品物;しなもの;shinamono;goods;barang;;OpenJLPT
+N4;;不便;ふべん;fuben;inconvenience;tidak praktis;;OpenJLPT
+N4;;付く;つく;tsuku;to be attached;menempel;;OpenJLPT
+N4;;夫;おっと;otto;husband;suami (milik sendiri);;OpenJLPT
+N4;;布団;ふとん;futon;"Japanese bedding; futon";"futon; kasur Jepang";;OpenJLPT
+N4;;怖い;こわい;kowai;frightening;menakutkan;;OpenJLPT
+N4;;普通;ふつう;futsuu;"usually; or a train that stops at every station";"biasa; kereta lokal";;OpenJLPT
+N4;;負ける;まける;makeru;to lose;kalah;;OpenJLPT
+N4;;部長;ぶちょう;buchou;head of a section;kepala departemen;;OpenJLPT
+N4;;復習;ふくしゅう;fukushuu;revision;mengulang pelajaran;;OpenJLPT
+N4;;複雑;ふくざつ;fukuzatsu;"complexity; complication";rumit;;OpenJLPT
+N4;;払う;はらう;harau;to pay;membayar;;OpenJLPT
+N4;;沸かす;わかす;wakasu;"to boil; to heat";"mendidihkan; memanaskan";;OpenJLPT
+N4;;沸く;わく;waku;"to boil; to grow hot; to get excited";"mendidih; memanas";;OpenJLPT
+N4;;文化;ぶんか;bunka;culture;budaya;;OpenJLPT
+N4;;文学;ぶんがく;bungaku;literature;sastra;;OpenJLPT
+N4;;文法;ぶんぽう;bunpou;grammar;tata bahasa;;OpenJLPT
+N4;;聞こえる;きこえる;kikoeru;to be heard;terdengar;;OpenJLPT
+N4;;米;こめ;kome;uncooked rice;beras;;OpenJLPT
+N4;;壁;かべ;kabe;wall;dinding;;OpenJLPT
+N4;;別;べつ;betsu;different;"lain; berbeda";;OpenJLPT
+N4;;別れる;わかれる;wakareru;to separate;berpisah;;OpenJLPT
+N4;;変;へん;hen;strange;aneh;;OpenJLPT
+N4;;変える;かえる;kaeru;to change;mengubah;;OpenJLPT
+N4;;変わる;かわる;kawaru;to change;berubah;;OpenJLPT
+N4;;片付ける;かたづける;katazukeru;to tidy up;membereskan;;OpenJLPT
+N4;;返事;へんじ;henji;reply;balasan;;OpenJLPT
+N4;;捕まえる;つかまえる;tsukamaeru;to seize;menangkap;;OpenJLPT
+N4;;暮れる;くれる;kureru;"to get dark; to come to an end";"menjadi gelap; berakhir";;OpenJLPT
+N4;;包む;つつむ;tsutsumu;to wrap;membungkus;;OpenJLPT
+N4;;放送;ほうそうする;housousuru;to broadcast;menyiarkan;;OpenJLPT
+N4;;法律;ほうりつ;houritsu;law;hukum;;OpenJLPT
+N4;;訪ねる;たずねる;tazuneru;to visit;mengunjungi;;OpenJLPT
+N4;;亡くなる;なくなる;nakunaru;to die;meninggal;;OpenJLPT
+N4;;忘れ物;わすれもの;wasuremono;lost article;barang tertinggal;;OpenJLPT
+N4;;貿易;ぼうえき;boueki;trade;perdagangan;;OpenJLPT
+N4;;僕;ぼく;boku;I (used by males);aku (dipakai pria);;OpenJLPT
+N4;;翻訳;ほんやく;hon'yaku;translation;terjemahan;;OpenJLPT
+N4;;漫画;まんが;manga;comic;komik;;OpenJLPT
+N4;;味;あじ;aji;flavour;rasa;;OpenJLPT
+N4;;味噌;みそ;miso;bean paste;"miso; pasta kedelai";;OpenJLPT
+N4;;眠い;ねむい;nemui;sleepy;mengantuk;;OpenJLPT
+N4;;眠る;ねむる;nemuru;to sleep;tidur;;OpenJLPT
+N4;;夢;ゆめ;yume;dream;mimpi;;OpenJLPT
+N4;;無くなる;なくなる;nakunaru;"to disappear; to get lost";"hilang; habis";;OpenJLPT
+N4;;無理;むり;muri;impossible;"mustahil; terlalu memaksa";;OpenJLPT
+N4;;娘;むすめ;musume;(humble) daughter;putri (milik sendiri);;OpenJLPT
+N4;;明日;あす;asu;tomorrow;besok;;OpenJLPT
+N4;;鳴る;なる;naru;to sound;berbunyi;;OpenJLPT
+N4;;毛;け;ke;hair or fur;"rambut; bulu";;OpenJLPT
+N4;;木綿;もめん;momen;cotton;katun;;OpenJLPT
+N4;;戻る;もどる;modoru;to turn back;kembali;;OpenJLPT
+N4;;役に立つ;やくにたつ;yakunitatsu;to be helpful;berguna;;OpenJLPT
+N4;;約束;やくそく;yakusoku;promise;janji;;OpenJLPT
+N4;;訳;わけ;wake;"meaning; reason";"arti; alasan";;OpenJLPT
+N4;;輸出;ゆしゅつする;yushutsusuru;to export;mengekspor;;OpenJLPT
+N4;;輸入;ゆにゅうする;yunyuusuru;to import;mengimpor;;OpenJLPT
+N4;;優しい;やさしい;yasashii;kind;"baik; lembut";;OpenJLPT
+N4;;遊び;あそび;asobi;play;permainan;;OpenJLPT
+N4;;予習;よしゅう;yoshuu;preparation for a lesson;mempersiapkan pelajaran;;OpenJLPT
+N4;;予定;よてい;yotei;arrangement;"rencana; jadwal";;OpenJLPT
+N4;;予約;よやく;yoyaku;reservation;"pemesanan; reservasi";;OpenJLPT
+N4;;揺れる;ゆれる;yureru;"to shake; to sway";bergoyang;;OpenJLPT
+N4;;用;よう;you;use;keperluan;;OpenJLPT
+N4;;用意;ようい;youi;preparation;persiapan;;OpenJLPT
+N4;;用事;ようじ;youji;things to do;urusan;;OpenJLPT
+N4;;葉;は;ha;leaf;daun;;OpenJLPT
+N4;;踊り;おどり;odori;a dance;tarian;;OpenJLPT
+N4;;踊る;おどる;odoru;to dance;menari;;OpenJLPT
+N4;;落す;おとす;otosu;to drop;menjatuhkan;;OpenJLPT
+N4;;落る;おちる;ochiru;to fall or drop;jatuh;;OpenJLPT
+N4;;利用;りよう;riyou;utilization;"penggunaan; pemanfaatan";;OpenJLPT
+N4;;理由;りゆう;riyuu;reason;alasan;;OpenJLPT
+N4;;裏;うら;ura;reverse side;"belakang; sisi sebaliknya";;OpenJLPT
+N4;;立てる;たてる;tateru;to stand something up;"menegakkan; mendirikan";;OpenJLPT
+N4;;留守;るす;rusu;absence;tidak ada di rumah;;OpenJLPT
+N4;;旅館;りょかん;ryokan;Japanese hotel;penginapan Jepang;;OpenJLPT
+N4;;両方;りょうほう;ryouhou;both sides;kedua-duanya;;OpenJLPT
+N4;;力;ちから;chikara;"strength; power";"tenaga; kekuatan";;OpenJLPT
+N4;;林;はやし;hayashi;"woods; forester";hutan kecil;;OpenJLPT
+N4;;例えば;たとえば;tatoeba;for example;misalnya;;OpenJLPT
+N4;;冷える;ひえる;hieru;to grow cold;menjadi dingin;;OpenJLPT
+N4;;冷房;れいぼう;reibou;air conditioning;pendingin ruangan;;OpenJLPT
+N4;;歴史;れきし;rekishi;history;sejarah;;OpenJLPT
+N4;;連れる;つれる;tsureru;to lead;"membawa (orang); mengajak";;OpenJLPT
+N4;;連絡;れんらく;renraku;contact;"kontak; menghubungi";;OpenJLPT
+N4;;腕;うで;ude;arm;lengan;;OpenJLPT
