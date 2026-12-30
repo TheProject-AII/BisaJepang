@@ -1,8 +1,9 @@
-﻿import 'dotenv/config';
+import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
 import { pool } from './db.js';
 import { authRouter } from './auth.js';
+import { materiRouter } from './materi.js';
 
 const app = express();
 app.use(cors());
@@ -36,6 +37,7 @@ app.get('/api/app-version/android', (req, res) => {
 });
 
 app.use('/api/auth', authRouter);
+app.use('/api/materi', materiRouter);
 
 const port = process.env.PORT || 4000;
 app.listen(port, () => console.log(`Server jalan di port ${port}`));
