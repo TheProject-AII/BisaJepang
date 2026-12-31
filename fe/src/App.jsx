@@ -6,6 +6,7 @@ import Belajar from './Belajar.jsx';
 import Latihan from './Latihan.jsx';
 import LatihanUjian from './LatihanUjian.jsx';
 import Kosakata from './Kosakata.jsx';
+import SatuanIsi from './SatuanIsi.jsx';
 import Profil from './Profil.jsx';
 import Splash, { SPLASH_MS } from './Splash.jsx';
 import { getToken } from './api.js';
@@ -39,6 +40,7 @@ export default function App() {
         </Route>
         <Route path="/latihan/:level" element={<LatihanUjian />} />
         <Route path="/kosakata" element={<Kosakata />} />
+        <Route path="/materi/:jenis/:no" element={<SatuanIsi />} />
       </Route>
       <Route path="*" element={<Navigate to="/belajar" replace />} />
     </Routes>
