@@ -56,7 +56,7 @@ export default function Belajar() {
         <Box
           component="img"
           src={logoHeader}
-          alt="BisaJepang"
+          alt="LPK Ganbaru"
           sx={{ height: 56, display: "block" }}
         />
         <Select

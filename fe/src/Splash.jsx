@@ -1,4 +1,4 @@
-﻿import { Box, Typography } from '@mui/material';
+import { Box, Typography } from '@mui/material';
 import logo from './assets/logo.png';
 
 export const SPLASH_MS = 5000;
@@ -39,10 +39,10 @@ export default function Splash() {
           animation: 'pop 0.7s ease-out both',
         }}
       >
-        <Box component="img" src={logo} alt="BisaJepang" sx={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+        <Box component="img" src={logo} alt="LPK Ganbaru" sx={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
       </Box>
       <Typography fontWeight={800} fontSize={28} color="primary.main" sx={{ animation: 'rise 0.7s ease-out 0.3s both' }}>
-        BisaJepang
+        LPK Ganbaru
       </Typography>
       <Typography color="text.secondary" sx={{ animation: 'rise 0.7s ease-out 0.5s both' }}>
         Belajar bahasa Jepang N5 dan N4
