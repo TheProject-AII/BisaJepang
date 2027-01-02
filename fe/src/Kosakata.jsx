@@ -1,8 +1,9 @@
-﻿import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import {
   Box,
   ButtonBase,
+  CircularProgress,
   IconButton,
   InputAdornment,
   LinearProgress,
@@ -17,7 +18,8 @@ import SearchIcon from "@mui/icons-material/Search";
 import CheckCircle from "@mui/icons-material/CheckCircle";
 import ChevronRight from "@mui/icons-material/ChevronRight";
 import { useLevel } from "./level.js";
-import { JUMLAH, UKURAN_SATUAN } from "./teoriInfo.js";
+import { ambilLevel, cariMateri, daftarSatuan } from "./materiApi.js";
+import ItemMateri from "./ItemMateri.jsx";
 
 const MONDAI = "\u3082\u3093\u3060\u3044";
 const HURUF = { kanji: "\u6F22", kosakata: "\u8A9E" };
@@ -48,22 +50,51 @@ export default function Kosakata() {
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
   const [pesan, setPesan] = useState("");
+  const [daftar, setDaftar] = useState([]);
+  const [memuat, setMemuat] = useState(false);
+  const [gagal, setGagal] = useState(false);
+  const [q, setQ] = useState("");
+  const [hasil, setHasil] = useState(null);
 
-  const lv = useLevel();
-  const level =
-    (Array.isArray(lv) ? lv[0] : typeof lv === "string" ? lv : lv && lv.level) ||
-    "N5";
+  const level = ambilLevel(useLevel());
 
   const tab = params.get("tab") === "teori" ? "teori" : "latihan";
   const jenis = params.get("jenis") === "kosakata" ? "kosakata" : "kanji";
 
   function ubah(tabBaru, jenisBaru) {
+    setQ("");
     setParams({ tab: tabBaru, jenis: jenisBaru }, { replace: true });
   }
 
-  const jumlah = (JUMLAH[level] || JUMLAH.N5)[jenis];
-  const banyakSatuan = Math.ceil(jumlah / UKURAN_SATUAN[jenis]);
-  const satuan = Array.from({ length: banyakSatuan }, (_, i) => i + 1);
+  useEffect(() => {
+    if (tab !== "teori") return;
+    let batal = false;
+    setMemuat(true);
+    setGagal(false);
+    daftarSatuan(jenis, level)
+      .then((d) => { if (!batal) setDaftar(d.satuan); })
+      .catch(() => { if (!batal) setGagal(true); })
+      .finally(() => { if (!batal) setMemuat(false); });
+    return () => { batal = true; };
+  }, [tab, jenis, level]);
+
+  useEffect(() => {
+    const kata = q.trim();
+    if (tab !== "teori" || kata === "") {
+      setHasil(null);
+      return;
+    }
+    let batal = false;
+    const t = setTimeout(() => {
+      cariMateri(jenis, level, kata)
+        .then((d) => { if (!batal) setHasil(d.item); })
+        .catch(() => { if (!batal) setHasil([]); });
+    }, 300);
+    return () => { batal = true; clearTimeout(t); };
+  }, [q, tab, jenis, level]);
+
+  const total = daftar.reduce((a, s) => a + s.jumlah, 0);
+  const satuanKata = jenis === "kanji" ? "kanji" : "kata";
 
   return (
     <Box sx={{ minHeight: "100dvh", bgcolor: "#e9e9ee", display: "flex", justifyContent: "center" }}>
@@ -198,7 +229,9 @@ export default function Kosakata() {
               <TextField
                 fullWidth
                 size="small"
-                placeholder={jenis === "kanji" ? "Cari kanji" : "Cari kosakata"}
+                value={q}
+                onChange={(e) => setQ(e.target.value)}
+                placeholder={jenis === "kanji" ? "Cari kanji, bacaan, atau arti" : "Cari kata, bacaan, atau arti"}
                 InputProps={{
                   startAdornment: (
                     <InputAdornment position="start"><SearchIcon /></InputAdornment>
@@ -207,63 +240,99 @@ export default function Kosakata() {
                 sx={{ mb: 2, "& .MuiOutlinedInput-root": { borderRadius: 2, bgcolor: "#fff" } }}
               />
 
-              <Box
-                sx={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  gap: 1,
-                  bgcolor: "#fff",
-                  borderRadius: 999,
-                  px: 1.5,
-                  py: 0.75,
-                  mb: 2,
-                }}
-              >
-                <CheckCircle color="primary" fontSize="small" />
-                <Typography fontWeight={700}>
-                  0/{jumlah} {jenis === "kanji" ? "kanji" : "kata"}
-                </Typography>
-              </Box>
-
-              <Box sx={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 1.5 }}>
-                {satuan.map((n) => (
-                  <ButtonBase
-                    key={n}
-                    onClick={() => setPesan("Isi satuan segera hadir")}
-                    sx={{ flexDirection: "column", gap: 0.75 }}
-                  >
-                    <Box
-                      sx={{
-                        width: "100%",
-                        aspectRatio: "1 / 1",
-                        bgcolor: "#fff",
-                        borderRadius: 3,
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                      }}
-                    >
-                      <Box
-                        sx={{
-                          width: "56%",
-                          aspectRatio: "1 / 1",
-                          borderRadius: 2,
-                          bgcolor: "#fdeaea",
-                          color: "primary.main",
-                          fontSize: 26,
-                          fontWeight: 800,
-                          display: "flex",
-                          alignItems: "center",
-                          justifyContent: "center",
-                        }}
-                      >
-                        {HURUF[jenis]}
-                      </Box>
+              {q.trim() !== "" ? (
+                <Box>
+                  {hasil === null && (
+                    <Box sx={{ display: "flex", justifyContent: "center", py: 3 }}>
+                      <CircularProgress size={24} />
                     </Box>
-                    <Typography fontSize={13}>Satuan {n}</Typography>
-                  </ButtonBase>
-                ))}
-              </Box>
+                  )}
+                  {hasil !== null && hasil.length === 0 && (
+                    <Typography color="text.secondary" align="center" sx={{ py: 3 }}>
+                      Tidak ada hasil
+                    </Typography>
+                  )}
+                  {hasil !== null && hasil.map((x) => (
+                    <ItemMateri key={x.id} jenis={jenis} item={x} tampilSatuan />
+                  ))}
+                </Box>
+              ) : (
+                <Box>
+                  <Box
+                    sx={{
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: 1,
+                      bgcolor: "#fff",
+                      borderRadius: 999,
+                      px: 1.5,
+                      py: 0.75,
+                      mb: 2,
+                    }}
+                  >
+                    <CheckCircle color="primary" fontSize="small" />
+                    <Typography fontWeight={700}>
+                      0/{total} {satuanKata}
+                    </Typography>
+                  </Box>
+
+                  {memuat && (
+                    <Box sx={{ display: "flex", justifyContent: "center", py: 3 }}>
+                      <CircularProgress size={28} />
+                    </Box>
+                  )}
+                  {gagal && (
+                    <Typography color="text.secondary" align="center" sx={{ py: 3 }}>
+                      Gagal memuat materi. Coba lagi.
+                    </Typography>
+                  )}
+
+                  {!memuat && !gagal && (
+                    <Box sx={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 1.5 }}>
+                      {daftar.map((s) => (
+                        <ButtonBase
+                          key={s.satuan}
+                          onClick={() => navigate(`/materi/${jenis}/${s.satuan}`)}
+                          sx={{ flexDirection: "column", gap: 0.5 }}
+                        >
+                          <Box
+                            sx={{
+                              width: "100%",
+                              aspectRatio: "1 / 1",
+                              bgcolor: "#fff",
+                              borderRadius: 3,
+                              display: "flex",
+                              alignItems: "center",
+                              justifyContent: "center",
+                            }}
+                          >
+                            <Box
+                              sx={{
+                                width: "56%",
+                                aspectRatio: "1 / 1",
+                                borderRadius: 2,
+                                bgcolor: "#fdeaea",
+                                color: "primary.main",
+                                fontSize: 26,
+                                fontWeight: 800,
+                                display: "flex",
+                                alignItems: "center",
+                                justifyContent: "center",
+                              }}
+                            >
+                              {HURUF[jenis]}
+                            </Box>
+                          </Box>
+                          <Typography fontSize={13}>Satuan {s.satuan}</Typography>
+                          <Typography fontSize={11} color="text.secondary">
+                            {s.jumlah} {satuanKata}
+                          </Typography>
+                        </ButtonBase>
+                      ))}
+                    </Box>
+                  )}
+                </Box>
+              )}
             </Box>
           </Box>
         )}

@@ -175,7 +175,7 @@ export default function AuthPage() {
             <Box
               component="img"
               src={logo}
-              alt="BisaJepang"
+              alt="LPK Ganbaru"
               sx={{
                 width: "100%",
                 height: "100%",
@@ -192,7 +192,7 @@ export default function AuthPage() {
               mb: 2,
             }}
           >
-            <Box component="img" src={logoTulisan} alt="BisaJepang" sx={{ width: 170, height: "auto", display: "block" }} />
+            <Box component="img" src={logoTulisan} alt="LPK Ganbaru" sx={{ width: 260, height: "auto", display: "block" }} />
           </Box>
 
           {error && (
@@ -257,7 +257,7 @@ export default function AuthPage() {
               textAlign="center"
               sx={{ flex: 1, fontSize: 12, ml: -1 }}
             >
-              By accessing BisaJepang, you agree to{" "}
+              By accessing LPK Ganbaru, you agree to{" "}
               <Link
                 href="#"
                 onClick={(e) => e.preventDefault()}

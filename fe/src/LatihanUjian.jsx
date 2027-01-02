@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { Navigate, useNavigate, useParams } from 'react-router-dom';
 import { Box, Button, Card, IconButton, Snackbar, ToggleButton, ToggleButtonGroup, Typography } from '@mui/material';
 import ArrowBackIosNew from '@mui/icons-material/ArrowBackIosNew';
@@ -41,7 +41,7 @@ export default function LatihanUjian() {
             <ArrowBackIosNew fontSize="small" />
           </IconButton>
           <Box sx={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", gap: 1, mr: 5 }}>
-            <Box component="img" src={logoHeader} alt="BisaJepang" sx={{ height: 44, display: "block" }} />
+            <Box component="img" src={logoHeader} alt="LPK Ganbaru" sx={{ height: 44, display: "block" }} />
             <Typography fontWeight={800} fontSize={20} sx={{ color: "#ED8B00" }}>{lv}</Typography>
           </Box>
         </Box>
